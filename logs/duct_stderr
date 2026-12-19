@@ -1,0 +1,622 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-19 12:50:01,714 [    INFO] Validating 590 files
+2026-12-19 12:50:15,546 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:15,571 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:15,694 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:16,148 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:16,161 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:16,401 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:16,505 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:16,726 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:50:18,247 [    INFO] [1/590] sub-Cage287M4/sub-Cage287M4_ses-20250522T155000.nwb: OK
+2026-12-19 12:50:18,615 [    INFO] [2/590] sub-Cage287M4/sub-Cage287M4_ses-20250517T135352_image.nwb: 1 issue
+2026-12-19 12:50:18,625 [    INFO] [3/590] sub-Cage287M4/sub-Cage287M4_ses-20250517T145353.nwb: OK
+2026-12-19 12:50:18,734 [    INFO] [4/590] sub-Cage287M4/sub-Cage287M4_ses-20250512T132651_image.nwb: 1 issue
+2026-12-19 12:50:18,913 [    INFO] [5/590] sub-Cage287M4/sub-Cage287M4_ses-20250512T142650.nwb: OK
+2026-12-19 12:50:19,037 [    INFO] [6/590] sub-Cage287M4/sub-Cage287M4_ses-20250522T145027_image.nwb: 1 issue
+2026-12-19 12:50:19,124 [    INFO] [7/590] sub-Cage287M4/sub-Cage287M4_ses-20250507T144133.nwb: OK
+2026-12-19 12:50:19,288 [    INFO] [8/590] sub-Cage287M4/sub-Cage287M4_ses-20250507T134124_image.nwb: 1 issue
+2026-12-19 12:50:24,875 [    INFO] [9/590] sub-Cage187M1/sub-Cage187M1_ses-20241208T142708_image.nwb: 1 issue
+2026-12-19 12:50:24,887 [    INFO] [10/590] sub-Cage187M1/sub-Cage187M1_ses-20241216T142323_image.nwb: 1 issue
+2026-12-19 12:50:25,073 [    INFO] [11/590] sub-Cage290M2/sub-Cage290M2_ses-20250618T113437_image.nwb: 1 issue
+2026-12-19 12:50:25,135 [    INFO] [12/590] sub-Cage187M1/sub-Cage187M1_ses-20241212T135340_image.nwb: 1 issue
+2026-12-19 12:50:25,224 [    INFO] [13/590] sub-Cage332M2/sub-Cage332M2_ses-20260204T152953.nwb: OK
+2026-12-19 12:50:25,417 [    INFO] [14/590] sub-Cage290M2/sub-Cage290M2_ses-20250622T105923_image.nwb: 1 issue
+2026-12-19 12:50:25,419 [    INFO] [15/590] sub-Cage290M2/sub-Cage290M2_ses-20250608T121747_image.nwb: 1 issue
+2026-12-19 12:50:25,504 [    INFO] [16/590] sub-Cage290M2/sub-Cage290M2_ses-20250613T105747_image.nwb: 1 issue
+2026-12-19 12:50:30,901 [    INFO] [17/590] sub-Cage332M2/sub-Cage332M2_ses-20260125T153216.nwb: OK
+2026-12-19 12:50:31,185 [    INFO] [18/590] sub-Cage332M2/sub-Cage332M2_ses-20260130T143620.nwb: OK
+2026-12-19 12:50:31,300 [    INFO] [19/590] sub-Cage332M2/sub-Cage332M2_ses-20260209T151837_image.nwb: 1 issue
+2026-12-19 12:50:31,321 [    INFO] [20/590] sub-Cage332M2/sub-Cage332M2_ses-20260209T161847.nwb: OK
+2026-12-19 12:50:31,689 [    INFO] [21/590] sub-Cage332M2/sub-Cage332M2_ses-20260130T133459_image.nwb: 1 issue
+2026-12-19 12:50:31,802 [    INFO] [22/590] sub-Cage332M2/sub-Cage332M2_ses-20260204T142942_image.nwb: 1 issue
+2026-12-19 12:50:31,848 [    INFO] [23/590] sub-Cage332M2/sub-Cage332M2_ses-20260125T143144_image.nwb: 1 issue
+2026-12-19 12:50:33,348 [    INFO] [24/590] sub-Cage5M3/sub-Cage5M3_ses-20220204T111445_image.nwb: 1 issue
+2026-12-19 12:50:36,843 [    INFO] [25/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220508T161042_image+ophys.nwb: 1 issue
+2026-12-19 12:50:37,305 [    INFO] [26/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220504T181238_ophys.nwb: OK
+2026-12-19 12:50:37,930 [    INFO] [27/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220508T173203_ophys.nwb: OK
+2026-12-19 12:50:38,328 [    INFO] [28/590] sub-Cage5M3/sub-Cage5M3_ses-20220212T115724.nwb: OK
+2026-12-19 12:50:38,762 [    INFO] [29/590] sub-Cage5M3/sub-Cage5M3_ses-20220209T114916.nwb: OK
+2026-12-19 12:50:39,197 [    INFO] [30/590] sub-Cage5M3/sub-Cage5M3_ses-20220209T104449_image.nwb: 1 issue
+2026-12-19 12:50:39,201 [    INFO] [31/590] sub-Cage5M3/sub-Cage5M3_ses-20220204T121627.nwb: OK
+2026-12-19 12:50:39,857 [    INFO] [32/590] sub-Cage5M3/sub-Cage5M3_ses-20220212T105807_image.nwb: 1 issue
+2026-12-19 12:50:41,462 [    INFO] [33/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220512T142727_image+ophys.nwb: 1 issue
+2026-12-19 12:50:43,150 [    INFO] [34/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220512T154558_ophys.nwb: OK
+2026-12-19 12:50:44,119 [    INFO] [35/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220504T165322_image+ophys.nwb: 1 issue
+2026-12-19 12:50:45,669 [    INFO] [36/590] sub-Cage185M3/sub-Cage185M3_ses-20241218T114827_image.nwb: 1 issue
+2026-12-19 12:50:46,411 [    INFO] [37/590] sub-Cage185M3/sub-Cage185M3_ses-20241214T121456_image.nwb: 1 issue
+2026-12-19 12:50:46,489 [    INFO] [38/590] sub-Cage185M3/sub-Cage185M3_ses-20241210T114533_image.nwb: 1 issue
+2026-12-19 12:50:46,600 [    INFO] [39/590] sub-Cage290M4/sub-Cage290M4_ses-20250619T113411_image.nwb: 1 issue
+2026-12-19 12:50:46,722 [    INFO] [40/590] sub-Cage290M4/sub-Cage290M4_ses-20250614T111813_image.nwb: 1 issue
+2026-12-19 12:50:47,619 [    INFO] [41/590] sub-Cage290M4/sub-Cage290M4_ses-20250609T123526_image.nwb: 1 issue
+2026-12-19 12:50:49,219 [    INFO] [42/590] sub-Cage290M4/sub-Cage290M4_ses-20250623T121607_image.nwb: 1 issue
+2026-12-19 12:50:49,853 [    INFO] [43/590] sub-Cage333M2/sub-Cage333M2_ses-20260209T174918.nwb: OK
+2026-12-19 12:50:51,245 [    INFO] [44/590] sub-Cage333M2/sub-Cage333M2_ses-20260204T165725.nwb: OK
+2026-12-19 12:50:52,630 [    INFO] [45/590] sub-Cage333M2/sub-Cage333M2_ses-20260130T151434_image.nwb: 1 issue
+2026-12-19 12:50:52,687 [    INFO] [46/590] sub-Cage333M2/sub-Cage333M2_ses-20260204T155757_image.nwb: 1 issue
+2026-12-19 12:50:52,843 [    INFO] [47/590] sub-Cage333M2/sub-Cage333M2_ses-20260209T164854_image.nwb: 1 issue
+2026-12-19 12:50:52,906 [    INFO] [48/590] sub-Cage333M2/sub-Cage333M2_ses-20260125T160704_image.nwb: 1 issue
+2026-12-19 12:50:53,136 [    INFO] [49/590] sub-Cage333M2/sub-Cage333M2_ses-20260130T161444.nwb: OK
+2026-12-19 12:50:55,153 [    INFO] [50/590] sub-Cage333M2/sub-Cage333M2_ses-20260125T170930.nwb: OK
+2026-12-19 12:50:55,796 [    INFO] [51/590] sub-Cage15M2/sub-Cage15M2_ses-20220319T112505_image.nwb: 1 issue
+2026-12-19 12:50:56,957 [    INFO] [52/590] sub-Cage15M2/sub-Cage15M2_ses-20220313T142504_image.nwb: 1 issue
+2026-12-19 12:50:59,136 [    INFO] [53/590] sub-Cage15M2/sub-Cage15M2_ses-20220316T143307_image.nwb: 1 issue
+2026-12-19 12:50:59,255 [    INFO] [54/590] sub-Cage186M2/sub-Cage186M2_ses-20241209T130319_image.nwb: 1 issue
+2026-12-19 12:50:59,319 [    INFO] [55/590] sub-Cage186M2/sub-Cage186M2_ses-20241213T131440_image.nwb: 1 issue
+2026-12-19 12:50:59,364 [    INFO] [56/590] sub-Cage186M2/sub-Cage186M2_ses-20241217T131623_image.nwb: 1 issue
+2026-12-19 12:51:00,097 [    INFO] [57/590] sub-Cage32M1/sub-Cage32M1_ses-20220619T135632_image.nwb: 1 issue
+2026-12-19 12:51:02,158 [    INFO] [58/590] sub-Cage288M3/sub-Cage288M3_ses-20250504T175305.nwb: OK
+2026-12-19 12:51:02,454 [    INFO] [59/590] sub-Cage32M1/sub-Cage32M1_ses-20220623T152344_image.nwb: 1 issue
+2026-12-19 12:51:02,841 [    INFO] [60/590] sub-Cage32M1/sub-Cage32M1_ses-20220714T121023_image.nwb: 1 issue
+2026-12-19 12:51:04,692 [    INFO] [61/590] sub-Cage288M3/sub-Cage288M3_ses-20250514T160959.nwb: OK
+2026-12-19 12:51:05,580 [    INFO] [62/590] sub-Cage288M3/sub-Cage288M3_ses-20250514T150938_image.nwb: 1 issue
+2026-12-19 12:51:05,664 [    INFO] [63/590] sub-Cage288M3/sub-Cage288M3_ses-20250519T150843_image.nwb: 1 issue
+2026-12-19 12:51:05,865 [    INFO] [64/590] sub-Cage288M3/sub-Cage288M3_ses-20250509T151529_image.nwb: 1 issue
+2026-12-19 12:51:06,259 [    INFO] [65/590] sub-Cage288M3/sub-Cage288M3_ses-20250504T165319_image.nwb: 1 issue
+2026-12-19 12:51:08,152 [    INFO] [66/590] sub-Cage288M3/sub-Cage288M3_ses-20250519T160822.nwb: OK
+2026-12-19 12:51:08,366 [    INFO] [67/590] sub-Cage288M4/sub-Cage288M4_ses-20250507T160152.nwb: OK
+2026-12-19 12:51:08,759 [    INFO] [68/590] sub-Cage288M3/sub-Cage288M3_ses-20250509T161520.nwb: OK
+2026-12-19 12:51:10,731 [    INFO] [69/590] sub-Cage288M4/sub-Cage288M4_ses-20250517T151141_image.nwb: 1 issue
+2026-12-19 12:51:11,398 [    INFO] [70/590] sub-Cage288M4/sub-Cage288M4_ses-20250512T154922.nwb: OK
+2026-12-19 12:51:11,998 [    INFO] [71/590] sub-Cage288M4/sub-Cage288M4_ses-20250522T170832.nwb: OK
+2026-12-19 12:51:12,019 [    INFO] [72/590] sub-Cage288M4/sub-Cage288M4_ses-20250512T144919_image.nwb: 1 issue
+2026-12-19 12:51:12,601 [    INFO] [73/590] sub-Cage288M4/sub-Cage288M4_ses-20250522T160840_image.nwb: 1 issue
+2026-12-19 12:51:14,180 [    INFO] [74/590] sub-Cage288M4/sub-Cage288M4_ses-20250517T161325.nwb: OK
+2026-12-19 12:51:14,261 [    INFO] [75/590] sub-Cage288M4/sub-Cage288M4_ses-20250507T150117_image.nwb: 1 issue
+2026-12-19 12:51:14,772 [    INFO] [76/590] sub-Cage16M2/sub-Cage16M2_ses-20220315T144115_image.nwb: 1 issue
+2026-12-19 12:51:16,629 [    INFO] [77/590] sub-Cage16M2/sub-Cage16M2_ses-20220317T120000_image.nwb: 1 issue
+2026-12-19 12:51:17,107 [    INFO] [78/590] sub-Cage16M2/sub-Cage16M2_ses-20220320T114555_image.nwb: 1 issue
+2026-12-19 12:51:18,341 [    INFO] [79/590] sub-Cage286M1/sub-Cage286M1_ses-20250510T132005.nwb: OK
+2026-12-19 12:51:18,370 [    INFO] [80/590] sub-Cage286M1/sub-Cage286M1_ses-20250515T123404_image.nwb: 1 issue
+2026-12-19 12:51:18,479 [    INFO] [81/590] sub-Cage286M1/sub-Cage286M1_ses-20250520T134028_image.nwb: 1 issue
+2026-12-19 12:51:19,298 [    INFO] [82/590] sub-Cage286M1/sub-Cage286M1_ses-20250505T144801.nwb: OK
+2026-12-19 12:51:19,979 [    INFO] [83/590] sub-Cage286M1/sub-Cage286M1_ses-20250515T133547.nwb: OK
+2026-12-19 12:51:21,236 [    INFO] [84/590] sub-Cage286M1/sub-Cage286M1_ses-20250510T122026_image.nwb: 1 issue
+2026-12-19 12:51:22,632 [    INFO] [85/590] sub-Cage286M1/sub-Cage286M1_ses-20250520T144041.nwb: OK
+2026-12-19 12:51:23,014 [    INFO] [86/590] sub-Cage286M1/sub-Cage286M1_ses-20250505T134820_image.nwb: 1 issue
+2026-12-19 12:51:24,845 [    INFO] [87/590] sub-Cage32M3/sub-Cage32M3_ses-20220624T133532_image.nwb: 1 issue
+2026-12-19 12:51:24,965 [    INFO] [88/590] sub-Cage32M3/sub-Cage32M3_ses-20220620T132946_image.nwb: 1 issue
+2026-12-19 12:51:25,490 [    INFO] [89/590] sub-Cage186M4/sub-Cage186M4_ses-20241219T125619_image.nwb: 1 issue
+2026-12-19 12:51:26,039 [    INFO] [90/590] sub-Cage32M3/sub-Cage32M3_ses-20220713T190217_image.nwb: 1 issue
+2026-12-19 12:51:26,299 [    INFO] [91/590] sub-Cage186M4/sub-Cage186M4_ses-20241215T125449_image.nwb: 1 issue
+2026-12-19 12:51:27,451 [    INFO] [92/590] sub-Cage186M4/sub-Cage186M4_ses-20241211T125954_image.nwb: 1 issue
+2026-12-19 12:51:29,061 [    INFO] [93/590] sub-Cage31M3/sub-Cage31M3_ses-20220622T113121_image.nwb: 1 issue
+2026-12-19 12:51:31,189 [    INFO] [94/590] sub-Cage287M1/sub-Cage287M1_ses-20250505T160834.nwb: OK
+2026-12-19 12:51:31,208 [    INFO] [95/590] sub-Cage31M3/sub-Cage31M3_ses-20220714T145410_image.nwb: 1 issue
+2026-12-19 12:51:31,415 [    INFO] [96/590] sub-Cage287M1/sub-Cage287M1_ses-20250520T145941_image.nwb: 1 issue
+2026-12-19 12:51:31,478 [    INFO] [97/590] sub-Cage31M3/sub-Cage31M3_ses-20220626T121119_image.nwb: 1 issue
+2026-12-19 12:51:31,905 [    INFO] [98/590] sub-Cage287M1/sub-Cage287M1_ses-20250510T143923.nwb: OK
+2026-12-19 12:51:32,470 [    INFO] [99/590] sub-Cage287M1/sub-Cage287M1_ses-20250505T150837_image.nwb: 1 issue
+2026-12-19 12:51:32,844 [    INFO] [100/590] sub-Cage287M1/sub-Cage287M1_ses-20250520T155859.nwb: OK
+2026-12-19 12:51:35,210 [    INFO] [101/590] sub-Cage287M1/sub-Cage287M1_ses-20250510T133922_image.nwb: 1 issue
+2026-12-19 12:51:36,207 [    INFO] [102/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220502T170630_image+ophys.nwb: 1 issue
+2026-12-19 12:51:36,241 [    INFO] [103/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220510T153133_image+ophys.nwb: 1 issue
+2026-12-19 12:51:36,355 [    INFO] [104/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220506T170758_image+ophys.nwb: 1 issue
+2026-12-19 12:51:36,756 [    INFO] [105/590] sub-Cage287M1/sub-Cage287M1_ses-20250515T145750.nwb: OK
+2026-12-19 12:51:37,415 [    INFO] [106/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220506T181604_ophys.nwb: OK
+2026-12-19 12:51:37,593 [    INFO] [107/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220510T164958_ophys.nwb: OK
+2026-12-19 12:51:37,906 [    INFO] [108/590] sub-Cage287M1/sub-Cage287M1_ses-20250515T135805_image.nwb: 1 issue
+2026-12-19 12:51:39,860 [    INFO] [109/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220502T181550_ophys.nwb: OK
+2026-12-19 12:51:42,514 [    INFO] [110/590] sub-Cage331M2/sub-Cage331M2_ses-20260130T130609.nwb: OK
+2026-12-19 12:51:42,550 [    INFO] [111/590] sub-Cage331M2/sub-Cage331M2_ses-20260125T135228.nwb: OK
+2026-12-19 12:51:43,565 [    INFO] [112/590] sub-Cage331M2/sub-Cage331M2_ses-20260204T140219.nwb: OK
+2026-12-19 12:51:44,363 [    INFO] [113/590] sub-Cage331M2/sub-Cage331M2_ses-20260209T144627.nwb: OK
+2026-12-19 12:51:44,766 [    INFO] [114/590] sub-Cage291M1/sub-Cage291M1_ses-20250607T140348_image.nwb: 1 issue
+2026-12-19 12:51:44,790 [    INFO] [115/590] sub-Cage291M1/sub-Cage291M1_ses-20250617T130443_image.nwb: 1 issue
+2026-12-19 12:51:44,959 [    INFO] [116/590] sub-Cage291M1/sub-Cage291M1_ses-20250620T122501_image.nwb: 1 issue
+2026-12-19 12:51:46,264 [    INFO] [117/590] sub-Cage291M1/sub-Cage291M1_ses-20250612T130253_image.nwb: 1 issue
+2026-12-19 12:51:48,491 [    INFO] [118/590] sub-Cage332M4/sub-Cage332M4_ses-20260129T142435.nwb: OK
+2026-12-19 12:51:48,584 [    INFO] [119/590] sub-Cage332M4/sub-Cage332M4_ses-20260203T140446.nwb: OK
+2026-12-19 12:51:49,745 [    INFO] [120/590] sub-Cage332M4/sub-Cage332M4_ses-20260124T133012_image.nwb: 1 issue
+2026-12-19 12:51:50,564 [    INFO] [121/590] sub-Cage332M4/sub-Cage332M4_ses-20260129T132458_image.nwb: 1 issue
+2026-12-19 12:51:50,685 [    INFO] [122/590] sub-Cage332M4/sub-Cage332M4_ses-20260124T143434.nwb: OK
+2026-12-19 12:51:50,962 [    INFO] [123/590] sub-Cage332M4/sub-Cage332M4_ses-20260208T132147_image.nwb: 1 issue
+2026-12-19 12:51:51,107 [    INFO] [124/590] sub-Cage332M4/sub-Cage332M4_ses-20260203T130454_image.nwb: 1 issue
+2026-12-19 12:51:52,095 [    INFO] [125/590] sub-Cage332M4/sub-Cage332M4_ses-20260208T142146.nwb: OK
+2026-12-19 12:51:53,669 [    INFO] [126/590] sub-Cage288M2/sub-Cage288M2_ses-20250506T153644.nwb: OK
+2026-12-19 12:51:54,658 [    INFO] [127/590] sub-Cage288M2/sub-Cage288M2_ses-20250521T154718_image.nwb: 1 issue
+2026-12-19 12:51:55,602 [    INFO] [128/590] sub-Cage288M2/sub-Cage288M2_ses-20250506T143649_image.nwb: 1 issue
+2026-12-19 12:51:55,805 [    INFO] [129/590] sub-Cage288M2/sub-Cage288M2_ses-20250511T162023.nwb: OK
+2026-12-19 12:51:56,540 [    INFO] [130/590] sub-Cage288M2/sub-Cage288M2_ses-20250516T161108.nwb: OK
+2026-12-19 12:51:56,802 [    INFO] [131/590] sub-Cage288M2/sub-Cage288M2_ses-20250521T164818.nwb: OK
+2026-12-19 12:51:57,261 [    INFO] [132/590] sub-Cage288M2/sub-Cage288M2_ses-20250511T152033_image.nwb: 1 issue
+2026-12-19 12:51:57,929 [    INFO] [133/590] sub-Cage288M2/sub-Cage288M2_ses-20250516T151138_image.nwb: 1 issue
+2026-12-19 12:51:59,556 [    INFO] [134/590] sub-Cage288M1/sub-Cage288M1_ses-20250505T162721_image.nwb: 1 issue
+2026-12-19 12:52:00,104 [    INFO] [135/590] sub-Cage288M1/sub-Cage288M1_ses-20250505T172644.nwb: OK
+2026-12-19 12:52:01,612 [    INFO] [136/590] sub-Cage288M1/sub-Cage288M1_ses-20250515T161858.nwb: OK
+2026-12-19 12:52:01,620 [    INFO] [137/590] sub-Cage288M1/sub-Cage288M1_ses-20250510T145743_image.nwb: 1 issue
+2026-12-19 12:52:02,761 [    INFO] [138/590] sub-Cage288M1/sub-Cage288M1_ses-20250520T172008.nwb: OK
+2026-12-19 12:52:02,782 [    INFO] [139/590] sub-Cage288M1/sub-Cage288M1_ses-20250515T151825_image.nwb: 1 issue
+2026-12-19 12:52:02,990 [    INFO] [140/590] sub-Cage288M1/sub-Cage288M1_ses-20250510T155751.nwb: OK
+2026-12-19 12:52:04,275 [    INFO] [141/590] sub-Cage288M1/sub-Cage288M1_ses-20250520T162000_image.nwb: 1 issue
+2026-12-19 12:52:05,361 [    INFO] [142/590] sub-Cage285M1/sub-Cage285M1_ses-20250520T132203.nwb: OK
+2026-12-19 12:52:06,336 [    INFO] [143/590] sub-Cage285M1/sub-Cage285M1_ses-20250510T105844_image.nwb: 1 issue
+2026-12-19 12:52:07,107 [    INFO] [144/590] sub-Cage285M1/sub-Cage285M1_ses-20250515T121443.nwb: OK
+2026-12-19 12:52:07,913 [    INFO] [145/590] sub-Cage285M1/sub-Cage285M1_ses-20250505T122822_image.nwb: 1 issue
+2026-12-19 12:52:08,849 [    INFO] [146/590] sub-Cage285M1/sub-Cage285M1_ses-20250505T132756.nwb: OK
+2026-12-19 12:52:09,161 [    INFO] [147/590] sub-Cage285M1/sub-Cage285M1_ses-20250520T122216_image.nwb: 1 issue
+2026-12-19 12:52:09,389 [    INFO] [148/590] sub-Cage285M1/sub-Cage285M1_ses-20250515T111512_image.nwb: 1 issue
+2026-12-19 12:52:10,048 [    INFO] [149/590] sub-Cage285M1/sub-Cage285M1_ses-20250510T115823.nwb: OK
+2026-12-19 12:52:11,681 [    INFO] [150/590] sub-Cage287M3/sub-Cage287M3_ses-20250509T135307_image.nwb: 1 issue
+2026-12-19 12:52:12,662 [    INFO] [151/590] sub-Cage287M3/sub-Cage287M3_ses-20250504T162751.nwb: OK
+2026-12-19 12:52:12,864 [    INFO] [152/590] sub-Cage287M3/sub-Cage287M3_ses-20250519T134942_image.nwb: 1 issue
+2026-12-19 12:52:14,056 [    INFO] [153/590] sub-Cage287M3/sub-Cage287M3_ses-20250514T134901_image.nwb: 1 issue
+2026-12-19 12:52:14,476 [    INFO] [154/590] sub-Cage287M3/sub-Cage287M3_ses-20250519T144858.nwb: OK
+2026-12-19 12:52:15,205 [    INFO] [155/590] sub-Cage287M3/sub-Cage287M3_ses-20250509T145401.nwb: OK
+2026-12-19 12:52:15,248 [    INFO] [156/590] sub-Cage287M3/sub-Cage287M3_ses-20250514T144845.nwb: OK
+2026-12-19 12:52:16,395 [    INFO] [157/590] sub-Cage287M3/sub-Cage287M3_ses-20250504T152713_image.nwb: 1 issue
+2026-12-19 12:52:17,549 [    INFO] [158/590] sub-Cage333M4/sub-Cage333M4_ses-20260129T155949.nwb: OK
+2026-12-19 12:52:18,351 [    INFO] [159/590] sub-Cage333M4/sub-Cage333M4_ses-20260203T153805.nwb: OK
+2026-12-19 12:52:18,472 [    INFO] [160/590] sub-Cage333M4/sub-Cage333M4_ses-20260124T161418.nwb: OK
+2026-12-19 12:52:19,502 [    INFO] [161/590] sub-Cage333M4/sub-Cage333M4_ses-20260208T155016.nwb: OK
+2026-12-19 12:52:20,607 [    INFO] [162/590] sub-Cage185M4/sub-Cage185M4_ses-20241211T115500_image.nwb: 1 issue
+2026-12-19 12:52:21,114 [    INFO] [163/590] sub-Cage185M4/sub-Cage185M4_ses-20241215T115256_image.nwb: 1 issue
+2026-12-19 12:52:21,327 [    INFO] [164/590] sub-Cage185M4/sub-Cage185M4_ses-20241219T115324_image.nwb: 1 issue
+2026-12-19 12:52:22,773 [    INFO] [165/590] sub-Cage285M4/sub-Cage285M4_ses-20250522T121249_image.nwb: 1 issue
+2026-12-19 12:52:22,980 [    INFO] [166/590] sub-Cage285M4/sub-Cage285M4_ses-20250512T114400.nwb: OK
+2026-12-19 12:52:24,640 [    INFO] [167/590] sub-Cage285M4/sub-Cage285M4_ses-20250507T110231_image.nwb: 1 issue
+2026-12-19 12:52:24,683 [    INFO] [168/590] sub-Cage285M4/sub-Cage285M4_ses-20250512T104245_image.nwb: 1 issue
+2026-12-19 12:52:25,472 [    INFO] [169/590] sub-Cage285M4/sub-Cage285M4_ses-20250517T121609.nwb: OK
+2026-12-19 12:52:26,435 [    INFO] [170/590] sub-Cage285M4/sub-Cage285M4_ses-20250507T120230.nwb: OK
+2026-12-19 12:52:26,672 [    INFO] [171/590] sub-Cage285M4/sub-Cage285M4_ses-20250517T111626_image.nwb: 1 issue
+2026-12-19 12:52:27,201 [    INFO] [172/590] sub-Cage285M4/sub-Cage285M4_ses-20250522T131208.nwb: OK
+2026-12-19 12:52:29,011 [    INFO] [173/590] sub-Cage32M2/sub-Cage32M2_ses-20220621T155925_image.nwb: 1 issue
+2026-12-19 12:52:29,300 [    INFO] [174/590] sub-Cage32M2/sub-Cage32M2_ses-20220625T130356_image.nwb: 1 issue
+2026-12-19 12:52:29,830 [    INFO] [175/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220504T161647_ophys.nwb: OK
+2026-12-19 12:52:30,309 [    INFO] [176/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220512T140212_ophys.nwb: OK
+2026-12-19 12:52:31,015 [    INFO] [177/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220504T151050_image+ophys.nwb: 1 issue
+2026-12-19 12:52:31,210 [    INFO] [178/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220508T140441_image+ophys.nwb: 1 issue
+2026-12-19 12:52:31,796 [    INFO] [179/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220512T125014_image+ophys.nwb: 1 issue
+2026-12-19 12:52:32,423 [    INFO] [180/590] sub-Cage32M2/sub-Cage32M2_ses-20220714T183010_image.nwb: 1 issue
+2026-12-19 12:52:33,924 [    INFO] [181/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220508T154409_ophys.nwb: OK
+2026-12-19 12:52:36,039 [    INFO] [182/590] sub-Cage33M3/sub-Cage33M3_ses-20220621T173531_image.nwb: 1 issue
+2026-12-19 12:52:36,954 [    INFO] [183/590] sub-Cage33M3/sub-Cage33M3_ses-20220625T143758_image.nwb: 1 issue
+2026-12-19 12:52:38,489 [    INFO] [184/590] sub-Cage16M3/sub-Cage16M3_ses-20220314T172531_image.nwb: 1 issue
+2026-12-19 12:52:38,664 [    INFO] [185/590] sub-Cage286M2/sub-Cage286M2_ses-20250506T130043.nwb: OK
+2026-12-19 12:52:38,774 [    INFO] [186/590] sub-Cage16M3/sub-Cage16M3_ses-20220312T161036_image.nwb: 1 issue
+2026-12-19 12:52:38,873 [    INFO] [187/590] sub-Cage16M3/sub-Cage16M3_ses-20220317T120000_image.nwb: 1 issue
+2026-12-19 12:52:39,424 [    INFO] [188/590] sub-Cage286M2/sub-Cage286M2_ses-20250516T133335.nwb: OK
+2026-12-19 12:52:39,966 [    INFO] [189/590] sub-Cage33M3/sub-Cage33M3_ses-20220715T145007_image.nwb: 1 issue
+2026-12-19 12:52:42,431 [    INFO] [190/590] sub-Cage286M2/sub-Cage286M2_ses-20250521T130840_image.nwb: 1 issue
+2026-12-19 12:52:42,488 [    INFO] [191/590] sub-Cage286M2/sub-Cage286M2_ses-20250511T133910.nwb: OK
+2026-12-19 12:52:44,572 [    INFO] [192/590] sub-Cage286M2/sub-Cage286M2_ses-20250506T120133_image.nwb: 1 issue
+2026-12-19 12:52:46,066 [    INFO] [193/590] sub-Cage286M2/sub-Cage286M2_ses-20250521T140840.nwb: OK
+2026-12-19 12:52:46,435 [    INFO] [194/590] sub-Cage16M1/sub-Cage16M1_ses-20220318T161846_image.nwb: 1 issue
+2026-12-19 12:52:46,462 [    INFO] [195/590] sub-Cage286M2/sub-Cage286M2_ses-20250511T123852_image.nwb: 1 issue
+2026-12-19 12:52:46,613 [    INFO] [196/590] sub-Cage286M2/sub-Cage286M2_ses-20250516T123342_image.nwb: 1 issue
+2026-12-19 12:52:46,696 [    INFO] [197/590] sub-Cage16M1/sub-Cage16M1_ses-20220316T160658_image.nwb: 1 issue
+2026-12-19 12:52:48,336 [    INFO] [198/590] sub-Cage16M1/sub-Cage16M1_ses-20220311T120000_image.nwb: 1 issue
+2026-12-19 12:52:48,807 [    INFO] [199/590] sub-Cage286M4/sub-Cage286M4_ses-20250522T133202_image.nwb: 1 issue
+2026-12-19 12:52:50,761 [    INFO] [200/590] sub-Cage286M4/sub-Cage286M4_ses-20250507T122108_image.nwb: 1 issue
+2026-12-19 12:52:51,947 [    INFO] [201/590] sub-Cage286M4/sub-Cage286M4_ses-20250507T132022.nwb: OK
+2026-12-19 12:52:52,520 [    INFO] [202/590] sub-Cage286M4/sub-Cage286M4_ses-20250517T133538.nwb: OK
+2026-12-19 12:52:52,596 [    INFO] [203/590] sub-Cage286M4/sub-Cage286M4_ses-20250512T120634_image.nwb: 1 issue
+2026-12-19 12:52:52,695 [    INFO] [204/590] sub-Cage286M4/sub-Cage286M4_ses-20250512T130606.nwb: OK
+2026-12-19 12:52:53,030 [    INFO] [205/590] sub-Cage286M4/sub-Cage286M4_ses-20250517T123605_image.nwb: 1 issue
+2026-12-19 12:52:54,000 [    INFO] [206/590] sub-Cage286M4/sub-Cage286M4_ses-20250522T143157.nwb: OK
+2026-12-19 12:52:54,947 [    INFO] [207/590] sub-Cage187M3/sub-Cage187M3_ses-20241210T135356_image.nwb: 1 issue
+2026-12-19 12:52:56,982 [    INFO] [208/590] sub-Cage187M3/sub-Cage187M3_ses-20241214T142214_image.nwb: 1 issue
+2026-12-19 12:52:58,132 [    INFO] [209/590] sub-Cage187M3/sub-Cage187M3_ses-20241218T135318_image.nwb: 1 issue
+2026-12-19 12:52:58,819 [    INFO] [210/590] sub-Cage290M3/sub-Cage290M3_ses-20250621T122042_image.nwb: 1 issue
+2026-12-19 12:52:58,950 [    INFO] [211/590] sub-Cage290M3/sub-Cage290M3_ses-20250620T110214_image.nwb: 1 issue
+2026-12-19 12:52:59,449 [    INFO] [212/590] sub-Cage290M3/sub-Cage290M3_ses-20250611T114558_image.nwb: 1 issue
+2026-12-19 12:52:59,562 [    INFO] [213/590] sub-Cage290M3/sub-Cage290M3_ses-20250615T113120_image.nwb: 1 issue
+2026-12-19 12:53:00,059 [    INFO] [214/590] sub-Cage285M3/sub-Cage285M3_ses-20250514T110454_image.nwb: 1 issue
+2026-12-19 12:53:01,458 [    INFO] [215/590] sub-Cage285M3/sub-Cage285M3_ses-20250504T124113_image.nwb: 1 issue
+2026-12-19 12:53:02,856 [    INFO] [216/590] sub-Cage285M3/sub-Cage285M3_ses-20250504T134111.nwb: OK
+2026-12-19 12:53:04,057 [    INFO] [217/590] sub-Cage285M3/sub-Cage285M3_ses-20250514T120437.nwb: OK
+2026-12-19 12:53:04,711 [    INFO] [218/590] sub-Cage285M3/sub-Cage285M3_ses-20250509T121246.nwb: OK
+2026-12-19 12:53:05,252 [    INFO] [219/590] sub-Cage285M3/sub-Cage285M3_ses-20250519T121042.nwb: OK
+2026-12-19 12:53:05,274 [    INFO] [220/590] sub-Cage285M3/sub-Cage285M3_ses-20250519T111009_image.nwb: 1 issue
+2026-12-19 12:53:05,725 [    INFO] [221/590] sub-Cage285M3/sub-Cage285M3_ses-20250509T111212_image.nwb: 1 issue
+2026-12-19 12:53:06,324 [    INFO] [222/590] sub-Cage330M3/sub-Cage330M3_ses-20260122T123058.nwb: OK
+2026-12-19 12:53:07,033 [    INFO] [223/590] sub-Cage330M3/sub-Cage330M3_ses-20260127T113324.nwb: OK
+2026-12-19 12:53:08,626 [    INFO] [224/590] sub-Cage330M3/sub-Cage330M3_ses-20260207T112708.nwb: OK
+2026-12-19 12:53:09,968 [    INFO] [225/590] sub-Cage330M3/sub-Cage330M3_ses-20260201T112353.nwb: OK
+2026-12-19 12:53:11,201 [    INFO] [226/590] sub-Cage33M4/sub-Cage33M4_ses-20220622T144041_image.nwb: 1 issue
+2026-12-19 12:53:11,897 [    INFO] [227/590] sub-Cage33M4/sub-Cage33M4_ses-20220626T151614_image.nwb: 1 issue
+2026-12-19 12:53:12,033 [    INFO] [228/590] sub-Cage290M1/sub-Cage290M1_ses-20250617T113935_image.nwb: 1 issue
+2026-12-19 12:53:12,564 [    INFO] [229/590] sub-Cage290M1/sub-Cage290M1_ses-20250621T110045_image.nwb: 1 issue
+2026-12-19 12:53:12,932 [    INFO] [230/590] sub-Cage33M4/sub-Cage33M4_ses-20220715T162505_image.nwb: 1 issue
+2026-12-19 12:53:13,290 [    INFO] [231/590] sub-Cage290M1/sub-Cage290M1_ses-20250612T114252_image.nwb: 1 issue
+2026-12-19 12:53:14,635 [    INFO] [232/590] sub-Cage290M1/sub-Cage290M1_ses-20250607T124322_image.nwb: 1 issue
+2026-12-19 12:53:15,665 [    INFO] [233/590] sub-Cage331M1/sub-Cage331M1_ses-20260123T142338.nwb: OK
+2026-12-19 12:53:16,862 [    INFO] [234/590] sub-Cage287M2/sub-Cage287M2_ses-20250516T145127.nwb: OK
+2026-12-19 12:53:17,518 [    INFO] [235/590] sub-Cage287M2/sub-Cage287M2_ses-20250521T152837.nwb: OK
+2026-12-19 12:53:18,574 [    INFO] [236/590] sub-Cage287M2/sub-Cage287M2_ses-20250506T141806.nwb: OK
+2026-12-19 12:53:18,938 [    INFO] [237/590] sub-Cage287M2/sub-Cage287M2_ses-20250511T150009.nwb: OK
+2026-12-19 12:53:19,474 [    INFO] [238/590] sub-Cage287M2/sub-Cage287M2_ses-20250516T135157_image.nwb: 1 issue
+2026-12-19 12:53:19,757 [    INFO] [239/590] sub-Cage287M2/sub-Cage287M2_ses-20250506T131833_image.nwb: 1 issue
+2026-12-19 12:53:20,951 [    INFO] [240/590] sub-Cage287M2/sub-Cage287M2_ses-20250511T140049_image.nwb: 1 issue
+2026-12-19 12:53:21,872 [    INFO] [241/590] sub-Cage287M2/sub-Cage287M2_ses-20250521T142842_image.nwb: 1 issue
+2026-12-19 12:53:23,021 [    INFO] [242/590] sub-Cage188M2/sub-Cage188M2_ses-20241218T145640_image.nwb: 1 issue
+2026-12-19 12:53:23,451 [    INFO] [243/590] sub-Cage188M2/sub-Cage188M2_ses-20241210T145836_image.nwb: 1 issue
+2026-12-19 12:53:24,976 [    INFO] [244/590] sub-Cage185M2/sub-Cage185M2_ses-20241209T115735_image.nwb: 1 issue
+2026-12-19 12:53:25,190 [    INFO] [245/590] sub-Cage188M2/sub-Cage188M2_ses-20241214T153112_image.nwb: 1 issue
+2026-12-19 12:53:26,099 [    INFO] [246/590] sub-Cage185M2/sub-Cage185M2_ses-20241217T121317_image.nwb: 1 issue
+2026-12-19 12:53:26,430 [    INFO] [247/590] sub-Cage185M2/sub-Cage185M2_ses-20241213T120852_image.nwb: 1 issue
+2026-12-19 12:53:26,775 [    INFO] [248/590] sub-Cage331M4/sub-Cage331M4_ses-20260208T125048.nwb: OK
+2026-12-19 12:53:27,922 [    INFO] [249/590] sub-Cage331M4/sub-Cage331M4_ses-20260129T123844.nwb: OK
+2026-12-19 12:53:28,880 [    INFO] [250/590] sub-Cage331M4/sub-Cage331M4_ses-20260124T125808.nwb: OK
+2026-12-19 12:53:29,172 [    INFO] [251/590] sub-Cage331M4/sub-Cage331M4_ses-20260203T123932.nwb: OK
+2026-12-19 12:53:31,266 [    INFO] [252/590] sub-Cage291M4/sub-Cage291M4_ses-20250614T123813_image.nwb: 1 issue
+2026-12-19 12:53:31,585 [    INFO] [253/590] sub-Cage291M4/sub-Cage291M4_ses-20250609T135916_image.nwb: 1 issue
+2026-12-19 12:53:32,365 [    INFO] [254/590] sub-Cage291M4/sub-Cage291M4_ses-20250619T125414_image.nwb: 1 issue
+2026-12-19 12:53:32,505 [    INFO] [255/590] sub-Cage291M4/sub-Cage291M4_ses-20250623T133803_image.nwb: 1 issue
+2026-12-19 12:53:32,733 [    INFO] [256/590] sub-Cage15M3/sub-Cage15M3_ses-20220314T155533_image.nwb: 1 issue
+2026-12-19 12:53:33,795 [    INFO] [257/590] sub-Cage15M3/sub-Cage15M3_ses-20220317T132116_image.nwb: 1 issue
+2026-12-19 12:53:34,644 [    INFO] [258/590] sub-Cage15M3/sub-Cage15M3_ses-20220311T120000_image.nwb: 1 issue
+2026-12-19 12:53:35,961 [    INFO] [259/590] sub-Cage186M1/sub-Cage186M1_ses-20241212T124946_image.nwb: 1 issue
+2026-12-19 12:53:37,213 [    INFO] [260/590] sub-Cage186M1/sub-Cage186M1_ses-20241208T132027_image.nwb: 1 issue
+2026-12-19 12:53:37,963 [    INFO] [261/590] sub-Cage186M1/sub-Cage186M1_ses-20241216T131857_image.nwb: 1 issue
+2026-12-19 12:53:38,417 [    INFO] [262/590] sub-Cage333M3/sub-Cage333M3_ses-20260206T162516.nwb: OK
+2026-12-19 12:53:38,527 [    INFO] [263/590] sub-Cage333M3/sub-Cage333M3_ses-20260201T150203_image.nwb: 1 issue
+2026-12-19 12:53:38,605 [    INFO] [264/590] sub-Cage333M3/sub-Cage333M3_ses-20260122T174224.nwb: OK
+2026-12-19 12:53:39,813 [    INFO] [265/590] sub-Cage333M3/sub-Cage333M3_ses-20260122T164158_image.nwb: 1 issue
+2026-12-19 12:53:40,889 [    INFO] [266/590] sub-Cage333M3/sub-Cage333M3_ses-20260206T152439_image.nwb: 1 issue
+2026-12-19 12:53:41,493 [    INFO] [267/590] sub-Cage333M3/sub-Cage333M3_ses-20260201T160207.nwb: OK
+2026-12-19 12:53:43,253 [    INFO] [268/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220503T185302_ophys.nwb: OK
+2026-12-19 12:53:43,308 [    INFO] [269/590] sub-Cage333M3/sub-Cage333M3_ses-20260127T162219.nwb: OK
+2026-12-19 12:53:43,413 [    INFO] [270/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220507T163952_ophys.nwb: OK
+2026-12-19 12:53:43,827 [    INFO] [271/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220511T154804_ophys.nwb: OK
+2026-12-19 12:53:44,192 [    INFO] [272/590] sub-Cage333M3/sub-Cage333M3_ses-20260127T152157_image.nwb: 1 issue
+2026-12-19 12:53:44,434 [    INFO] [273/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220503T172727_image+ophys.nwb: 1 issue
+2026-12-19 12:53:45,406 [    INFO] [274/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220511T143543_image+ophys.nwb: 1 issue
+2026-12-19 12:53:46,127 [    INFO] [275/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220507T144557_image+ophys.nwb: 1 issue
+2026-12-19 12:53:49,295 [    INFO] [276/590] sub-Cage16M4/sub-Cage16M4_ses-20220316T173744_image.nwb: 1 issue
+2026-12-19 12:53:49,572 [    INFO] [277/590] sub-Cage16M4/sub-Cage16M4_ses-20220319T125120_image.nwb: 1 issue
+2026-12-19 12:53:50,027 [    INFO] [278/590] sub-Cage16M4/sub-Cage16M4_ses-20220313T155706_image.nwb: 1 issue
+2026-12-19 12:53:51,384 [    INFO] [279/590] sub-Cage15M1/sub-Cage15M1_ses-20220312T144012_image.nwb: 1 issue
+2026-12-19 12:53:51,447 [    INFO] [280/590] sub-Cage31M1/sub-Cage31M1_ses-20220621T141852_image.nwb: 1 issue
+2026-12-19 12:53:52,076 [    INFO] [281/590] sub-Cage31M1/sub-Cage31M1_ses-20220713T134806_image.nwb: 1 issue
+2026-12-19 12:53:52,413 [    INFO] [282/590] sub-Cage31M1/sub-Cage31M1_ses-20220715T120024_image.nwb: 1 issue
+2026-12-19 12:53:53,998 [    INFO] [283/590] sub-Cage15M1/sub-Cage15M1_ses-20220315T131415_image.nwb: 1 issue
+2026-12-19 12:53:55,695 [    INFO] [284/590] sub-Cage15M1/sub-Cage15M1_ses-20220318T144933_image.nwb: 1 issue
+2026-12-19 12:53:55,877 [    INFO] [285/590] sub-Cage330M2/sub-Cage330M2_ses-20260130T113411.nwb: OK
+2026-12-19 12:53:56,001 [    INFO] [286/590] sub-Cage330M2/sub-Cage330M2_ses-20260125T104332_image.nwb: 1 issue
+2026-12-19 12:53:56,999 [    INFO] [287/590] sub-Cage330M2/sub-Cage330M2_ses-20260125T114707.nwb: OK
+2026-12-19 12:53:58,154 [    INFO] [288/590] sub-Cage330M2/sub-Cage330M2_ses-20260204T123218.nwb: OK
+2026-12-19 12:53:58,209 [    INFO] [289/590] sub-Cage330M2/sub-Cage330M2_ses-20260130T103311_image.nwb: 1 issue
+2026-12-19 12:53:59,087 [    INFO] [290/590] sub-Cage330M2/sub-Cage330M2_ses-20260209T121156_image.nwb: 1 issue
+2026-12-19 12:54:00,178 [    INFO] [291/590] sub-Cage330M2/sub-Cage330M2_ses-20260204T113304_image.nwb: 1 issue
+2026-12-19 12:54:01,887 [    INFO] [292/590] sub-Cage330M2/sub-Cage330M2_ses-20260209T131151.nwb: OK
+2026-12-19 12:54:02,351 [    INFO] [293/590] sub-Cage20-M2/sub-Cage20-M2_ses-20220513T152341_image+ophys.nwb: 1 issue
+2026-12-19 12:54:02,668 [    INFO] [294/590] sub-Cage33M1/sub-Cage33M1_ses-20220619T153003_image.nwb: 1 issue
+2026-12-19 12:54:02,827 [    INFO] [295/590] sub-Cage33M1/sub-Cage33M1_ses-20220627T153717_image.nwb: 1 issue
+2026-12-19 12:54:03,054 [    INFO] [296/590] sub-Cage20-M2/sub-Cage20-M2_ses-20220509T152316_image+ophys.nwb: 1 issue
+2026-12-19 12:54:04,040 [    INFO] [297/590] sub-Cage20-M2/sub-Cage20-M2_ses-20220505T180559_ophys.nwb: OK
+2026-12-19 12:54:04,085 [    INFO] [298/590] sub-Cage33M1/sub-Cage33M1_ses-20220623T165706_image.nwb: 1 issue
+2026-12-19 12:54:05,093 [    INFO] [299/590] sub-Cage20-M2/sub-Cage20-M2_ses-20220509T164033_ophys.nwb: OK
+2026-12-19 12:54:06,709 [    INFO] [300/590] sub-Cage20-M2/sub-Cage20-M2_ses-20220513T163724_ophys.nwb: OK
+2026-12-19 12:54:09,451 [    INFO] [301/590] sub-Cage31M4/sub-Cage31M4_ses-20220620T115017_image.nwb: 1 issue
+2026-12-19 12:54:09,716 [    INFO] [302/590] sub-Cage31M4/sub-Cage31M4_ses-20220624T120011_image.nwb: 1 issue
+2026-12-19 12:54:10,252 [    INFO] [303/590] sub-Cage31M4/sub-Cage31M4_ses-20220714T163417_image.nwb: 1 issue
+2026-12-19 12:54:11,506 [    INFO] [304/590] sub-Cage6M2/sub-Cage6M2_ses-20220213T134435.nwb: OK
+2026-12-19 12:54:11,564 [    INFO] [305/590] sub-Cage6M2/sub-Cage6M2_ses-20220209T132830.nwb: OK
+2026-12-19 12:54:12,304 [    INFO] [306/590] sub-Cage6M2/sub-Cage6M2_ses-20220205T131817_image.nwb: 1 issue
+2026-12-19 12:54:12,581 [    INFO] [307/590] sub-Cage6M2/sub-Cage6M2_ses-20220213T124412_image.nwb: 1 issue
+2026-12-19 12:54:13,353 [    INFO] [308/590] sub-Cage6M2/sub-Cage6M2_ses-20220205T142035.nwb: OK
+2026-12-19 12:54:16,733 [    INFO] [309/590] sub-Cage285M2/sub-Cage285M2_ses-20250506T104031_image.nwb: 1 issue
+2026-12-19 12:54:16,817 [    INFO] [310/590] sub-Cage285M2/sub-Cage285M2_ses-20250511T111853_image.nwb: 1 issue
+2026-12-19 12:54:16,908 [    INFO] [311/590] sub-Cage285M2/sub-Cage285M2_ses-20250521T124830.nwb: OK
+2026-12-19 12:54:16,958 [    INFO] [312/590] sub-Cage285M2/sub-Cage285M2_ses-20250506T113919.nwb: OK
+2026-12-19 12:54:17,653 [    INFO] [313/590] sub-Cage6M2/sub-Cage6M2_ses-20220209T122243_image.nwb: 1 issue
+2026-12-19 12:54:18,048 [    INFO] [314/590] sub-Cage285M2/sub-Cage285M2_ses-20250511T121904.nwb: OK
+2026-12-19 12:54:18,888 [    INFO] [315/590] sub-Cage285M2/sub-Cage285M2_ses-20250521T114927_image.nwb: 1 issue
+2026-12-19 12:54:19,594 [    INFO] [316/590] sub-Cage285M2/sub-Cage285M2_ses-20250516T111421_image.nwb: 1 issue
+2026-12-19 12:54:22,222 [    INFO] [317/590] sub-Cage285M2/sub-Cage285M2_ses-20250516T121446.nwb: OK
+2026-12-19 12:54:24,386 [    INFO] [318/590] sub-Cage286M3/sub-Cage286M3_ses-20250504T150711.nwb: OK
+2026-12-19 12:54:24,404 [    INFO] [319/590] sub-Cage286M3/sub-Cage286M3_ses-20250504T140546_image.nwb: 1 issue
+2026-12-19 12:54:24,497 [    INFO] [320/590] sub-Cage286M3/sub-Cage286M3_ses-20250519T122934_image.nwb: 1 issue
+2026-12-19 12:54:24,704 [    INFO] [321/590] sub-Cage33M2/sub-Cage33M2_ses-20220624T150737_image.nwb: 1 issue
+2026-12-19 12:54:25,020 [    INFO] [322/590] sub-Cage33M2/sub-Cage33M2_ses-20220620T150753_image.nwb: 1 issue
+2026-12-19 12:54:25,648 [    INFO] [323/590] sub-Cage33M2/sub-Cage33M2_ses-20220714T200453_image.nwb: 1 issue
+2026-12-19 12:54:25,714 [    INFO] [324/590] sub-Cage286M3/sub-Cage286M3_ses-20250514T122919_image.nwb: 1 issue
+2026-12-19 12:54:28,001 [    INFO] [325/590] sub-Cage286M3/sub-Cage286M3_ses-20250514T132845.nwb: OK
+2026-12-19 12:54:30,259 [    INFO] [326/590] sub-Cage286M3/sub-Cage286M3_ses-20250519T132901.nwb: OK
+2026-12-19 12:54:31,371 [    INFO] [327/590] sub-Cage286M3/sub-Cage286M3_ses-20250509T133307.nwb: OK
+2026-12-19 12:54:31,913 [    INFO] [328/590] sub-Cage286M3/sub-Cage286M3_ses-20250509T123251_image.nwb: 1 issue
+2026-12-19 12:54:32,277 [    INFO] [329/590] sub-Cage332M1/sub-Cage332M1_ses-20260207T143149.nwb: OK
+2026-12-19 12:54:32,382 [    INFO] [330/590] sub-Cage332M1/sub-Cage332M1_ses-20260123T150242_image.nwb: 1 issue
+2026-12-19 12:54:32,541 [    INFO] [331/590] sub-Cage332M1/sub-Cage332M1_ses-20260207T133146_image.nwb: 1 issue
+2026-12-19 12:54:32,545 [    INFO] [332/590] sub-Cage332M1/sub-Cage332M1_ses-20260128T121145_image.nwb: 1 issue
+2026-12-19 12:54:33,956 [    INFO] [333/590] sub-Cage332M1/sub-Cage332M1_ses-20260128T131244.nwb: OK
+2026-12-19 12:54:35,964 [    INFO] [334/590] sub-Cage332M1/sub-Cage332M1_ses-20260123T160427.nwb: OK
+2026-12-19 12:54:37,460 [    INFO] [335/590] sub-Cage332M1/sub-Cage332M1_ses-20260202T134937_image.nwb: 1 issue
+2026-12-19 12:54:37,756 [    INFO] [336/590] sub-Cage332M1/sub-Cage332M1_ses-20260202T144936.nwb: OK
+2026-12-19 12:54:38,987 [    INFO] [337/590] sub-Cage31M2/sub-Cage31M2_ses-20220627T115832_image.nwb: 1 issue
+2026-12-19 12:54:39,308 [    INFO] [338/590] sub-Cage31M2/sub-Cage31M2_ses-20220619T122142_image.nwb: 1 issue
+2026-12-19 12:54:39,939 [    INFO] [339/590] sub-Cage31M2/sub-Cage31M2_ses-20220623T134513_image.nwb: 1 issue
+2026-12-19 12:54:40,023 [    INFO] [340/590] sub-Cage6M1/sub-Cage6M1_ses-20220210T134020.nwb: OK
+2026-12-19 12:54:41,561 [    INFO] [341/590] sub-Cage6M1/sub-Cage6M1_ses-20220202T123803_image.nwb: 1 issue
+2026-12-19 12:54:43,650 [    INFO] [342/590] sub-Cage6M1/sub-Cage6M1_ses-20220210T123626_image.nwb: 1 issue
+2026-12-19 12:54:44,221 [    INFO] [343/590] sub-Cage6M1/sub-Cage6M1_ses-20220206T131308.nwb: OK
+2026-12-19 12:54:45,252 [    INFO] [344/590] sub-Cage6M1/sub-Cage6M1_ses-20220206T121103_image.nwb: 1 issue
+2026-12-19 12:54:45,526 [    INFO] [345/590] sub-Cage291M2/sub-Cage291M2_ses-20250622T121836_image.nwb: 1 issue
+2026-12-19 12:54:45,794 [    INFO] [346/590] sub-Cage6M1/sub-Cage6M1_ses-20220202T133929.nwb: OK
+2026-12-19 12:54:46,228 [    INFO] [347/590] sub-Cage291M2/sub-Cage291M2_ses-20250608T134642_image.nwb: 1 issue
+2026-12-19 12:54:46,319 [    INFO] [348/590] sub-Cage291M2/sub-Cage291M2_ses-20250613T122120_image.nwb: 1 issue
+2026-12-19 12:54:47,713 [    INFO] [349/590] sub-Cage291M2/sub-Cage291M2_ses-20250618T125422_image.nwb: 1 issue
+2026-12-19 12:54:49,479 [    INFO] [350/590] sub-Cage330M1/sub-Cage330M1_ses-20260123T124845.nwb: OK
+2026-12-19 12:54:50,291 [    INFO] [351/590] sub-Cage330M1/sub-Cage330M1_ses-20260123T114837_image.nwb: 1 issue
+2026-12-19 12:54:51,191 [    INFO] [352/590] sub-Cage330M1/sub-Cage330M1_ses-20260202T131615.nwb: OK
+2026-12-19 12:54:51,366 [    INFO] [353/590] sub-Cage330M1/sub-Cage330M1_ses-20260128T113049.nwb: OK
+2026-12-19 12:54:51,443 [    INFO] [354/590] sub-Cage330M1/sub-Cage330M1_ses-20260207T120317_image.nwb: 1 issue
+2026-12-19 12:54:51,716 [    INFO] [355/590] sub-Cage330M1/sub-Cage330M1_ses-20260207T130400.nwb: OK
+2026-12-19 12:54:51,836 [    INFO] [356/590] sub-Cage287M4/sub-Cage287M4_ses-20250507T134124_image/26b15535-6965-4b7b-89bd-adc942c81b9a_external_file_0.mp4: OK
+2026-12-19 12:54:52,604 [    INFO] [357/590] sub-Cage330M1/sub-Cage330M1_ses-20260202T121537_image.nwb: 1 issue
+2026-12-19 12:54:52,683 [    INFO] [358/590] sub-Cage287M4/sub-Cage287M4_ses-20250512T132651_image/3c0769c1-49ae-4799-9780-b5dfe6f6e94c_external_file_0.mp4: OK
+2026-12-19 12:54:53,602 [    INFO] [359/590] sub-Cage330M1/sub-Cage330M1_ses-20260128T103112_image.nwb: 1 issue
+2026-12-19 12:54:53,669 [    INFO] [360/590] sub-Cage287M4/sub-Cage287M4_ses-20250522T145027_image/3d7e3772-ef24-47f4-9aa9-c662f734ddc2_external_file_0.mp4: OK
+2026-12-19 12:54:54,720 [    INFO] [361/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220513T144710_ophys.nwb: OK
+2026-12-19 12:54:54,833 [    INFO] [362/590] sub-Cage287M4/sub-Cage287M4_ses-20250517T135352_image/78b68426-fe18-4e4b-99cc-c2fc2b606da6_external_file_0.mp4: OK
+2026-12-19 12:54:55,002 [    INFO] [363/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220509T133739_image+ophys.nwb: 1 issue
+2026-12-19 12:54:55,080 [    INFO] [364/590] sub-Cage187M1/sub-Cage187M1_ses-20241208T142708_image/fc20e58b-5a5f-4424-8769-e808f7299d72_external_file_0.mp4: OK
+2026-12-19 12:54:55,797 [    INFO] [365/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220509T144946_ophys.nwb: OK
+2026-12-19 12:54:55,871 [    INFO] [366/590] sub-Cage187M1/sub-Cage187M1_ses-20241212T135340_image/0247f0f0-4bca-4117-b553-97a401c1761f_external_file_0.mp4: OK
+2026-12-19 12:54:56,206 [    INFO] [367/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220513T133522_image+ophys.nwb: 1 issue
+2026-12-19 12:54:56,283 [    INFO] [368/590] sub-Cage187M1/sub-Cage187M1_ses-20241216T142323_image/31868404-4852-4abb-989c-689f8017422c_external_file_0.mp4: OK
+2026-12-19 12:54:56,354 [    INFO] [369/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220505T150442_image+ophys.nwb: 1 issue
+2026-12-19 12:54:56,401 [    INFO] [370/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220505T161726_ophys.nwb: OK
+2026-12-19 12:54:56,427 [    INFO] [371/590] sub-Cage290M2/sub-Cage290M2_ses-20250622T105923_image/d04cee36-6b8a-4275-8de5-4dd9eb42426e_external_file_0.mp4: OK
+2026-12-19 12:54:56,504 [    INFO] [372/590] sub-Cage290M2/sub-Cage290M2_ses-20250613T105747_image/d3795fe6-d9f5-479f-9d54-0e27e3c55be2_external_file_0.mp4: OK
+2026-12-19 12:54:56,576 [    INFO] [373/590] sub-Cage290M2/sub-Cage290M2_ses-20250618T113437_image/c4b7c44a-fc5f-416d-8070-acb24842b879_external_file_0.mp4: OK
+2026-12-19 12:54:56,648 [    INFO] [374/590] sub-Cage290M2/sub-Cage290M2_ses-20250608T121747_image/be0647c8-d58d-418e-b2ac-21bc32688aec_external_file_0.mp4: OK
+2026-12-19 12:54:56,719 [    INFO] [375/590] sub-Cage332M2/sub-Cage332M2_ses-20260204T142942_image/a714c3ab-4ce5-4a68-955f-aa702f21593b_external_file_0.mp4: OK
+2026-12-19 12:54:56,789 [    INFO] [376/590] sub-Cage332M2/sub-Cage332M2_ses-20260209T151837_image/2f0790d1-2ce3-451c-bb89-54f1c824e82b_external_file_0.mp4: OK
+2026-12-19 12:54:56,857 [    INFO] [377/590] sub-Cage332M2/sub-Cage332M2_ses-20260130T133459_image/4ac109cb-dc2d-491a-b6db-41a711f21981_external_file_0.mp4: OK
+2026-12-19 12:54:56,936 [    INFO] [378/590] sub-Cage332M2/sub-Cage332M2_ses-20260125T143144_image/0acfadb6-9438-4a64-a910-e29cfc8e79a1_external_file_0.mp4: OK
+2026-12-19 12:54:57,011 [    INFO] [379/590] sub-Cage5M3/sub-Cage5M3_ses-20220212T105807_image/ef412744-fe0f-470d-8b53-c08aeb9f8165_external_file_0.mp4: OK
+2026-12-19 12:54:57,089 [    INFO] [380/590] sub-Cage5M3/sub-Cage5M3_ses-20220204T111445_image/d66aaaa6-275a-44ef-883c-c0513ae7467f_external_file_0.mp4: OK
+2026-12-19 12:54:57,166 [    INFO] [381/590] sub-Cage5M3/sub-Cage5M3_ses-20220209T104449_image/7ebf8008-ef04-4567-bb99-4737f68e06af_external_file_0.mp4: OK
+2026-12-19 12:54:57,240 [    INFO] [382/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220512T142727_image+ophys/33233573-90c3-4c06-bb1c-8cd632a6165e_external_file_0.mp4: OK
+2026-12-19 12:54:57,315 [    INFO] [383/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220508T161042_image+ophys/51cfcf11-cb47-470b-8978-8c8020588137_external_file_0.mp4: OK
+2026-12-19 12:54:57,400 [    INFO] [384/590] sub-Cage20-M4/sub-Cage20-M4_ses-20220504T165322_image+ophys/a7bc2010-3096-494a-9734-669cbaee3f4d_external_file_0.mp4: OK
+2026-12-19 12:54:57,482 [    INFO] [385/590] sub-Cage185M3/sub-Cage185M3_ses-20241214T121456_image/6cc304b2-37ac-49a2-8282-111052b7791f_external_file_0.mp4: OK
+2026-12-19 12:54:57,554 [    INFO] [386/590] sub-Cage185M3/sub-Cage185M3_ses-20241218T114827_image/2ab1e19c-ea5e-43d2-843c-0f70abd94333_external_file_0.mp4: OK
+2026-12-19 12:54:57,623 [    INFO] [387/590] sub-Cage185M3/sub-Cage185M3_ses-20241210T114533_image/0a2b4de9-c4f1-42e4-a6db-fdeda496b341_external_file_0.mp4: OK
+2026-12-19 12:54:57,692 [    INFO] [388/590] sub-Cage290M4/sub-Cage290M4_ses-20250619T113411_image/bb11566f-7b0a-4e96-be42-330dbed6cccf_external_file_0.mp4: OK
+2026-12-19 12:54:57,761 [    INFO] [389/590] sub-Cage290M4/sub-Cage290M4_ses-20250609T123526_image/145030e8-37d5-4a6a-8a5c-4f0af1c49804_external_file_0.mp4: OK
+2026-12-19 12:54:57,829 [    INFO] [390/590] sub-Cage290M4/sub-Cage290M4_ses-20250623T121607_image/33317cd8-2c1e-4d56-8025-dddf9fd91f07_external_file_0.mp4: OK
+2026-12-19 12:54:57,900 [    INFO] [391/590] sub-Cage290M4/sub-Cage290M4_ses-20250614T111813_image/4e47f707-bd46-4b39-b700-f890eb696315_external_file_0.mp4: OK
+2026-12-19 12:54:57,972 [    INFO] [392/590] sub-Cage333M2/sub-Cage333M2_ses-20260125T160704_image/be94acfe-a327-431f-93c2-d06f2d823519_external_file_0.mp4: OK
+2026-12-19 12:54:58,042 [    INFO] [393/590] sub-Cage333M2/sub-Cage333M2_ses-20260204T155757_image/8201f615-0a92-4089-ae67-64dfe3f53a40_external_file_0.mp4: OK
+2026-12-19 12:54:58,111 [    INFO] [394/590] sub-Cage333M2/sub-Cage333M2_ses-20260130T151434_image/0c58bbb4-5711-476b-b2de-5c671593cf6d_external_file_0.mp4: OK
+2026-12-19 12:54:58,177 [    INFO] [395/590] sub-Cage333M2/sub-Cage333M2_ses-20260209T164854_image/241d882b-6fa1-4b0e-9651-2a7baf6fd537_external_file_0.mp4: OK
+2026-12-19 12:54:58,249 [    INFO] [396/590] sub-Cage15M2/sub-Cage15M2_ses-20220313T142504_image/f478f900-f028-4cd3-b291-22bc94f6694f_external_file_0.mp4: OK
+2026-12-19 12:54:58,320 [    INFO] [397/590] sub-Cage15M2/sub-Cage15M2_ses-20220316T143307_image/d225968e-32d9-4ac3-a879-6641231f5337_external_file_0.mp4: OK
+2026-12-19 12:54:58,388 [    INFO] [398/590] sub-Cage15M2/sub-Cage15M2_ses-20220319T112505_image/1cf2995e-4d29-4240-b417-c3c3450c60c4_external_file_0.mp4: OK
+2026-12-19 12:54:58,456 [    INFO] [399/590] sub-Cage186M2/sub-Cage186M2_ses-20241217T131623_image/9e9b5d77-a337-47e5-bbab-7f6ea47920fe_external_file_0.mp4: OK
+2026-12-19 12:54:58,526 [    INFO] [400/590] sub-Cage186M2/sub-Cage186M2_ses-20241209T130319_image/dce75bef-c3ff-47f8-9155-10ecfc06b2e8_external_file_0.mp4: OK
+2026-12-19 12:54:58,595 [    INFO] [401/590] sub-Cage186M2/sub-Cage186M2_ses-20241213T131440_image/17a8436d-af91-41ce-a7e3-94feec5ffa61_external_file_0.mp4: OK
+2026-12-19 12:54:58,665 [    INFO] [402/590] sub-Cage32M1/sub-Cage32M1_ses-20220619T135632_image/3b76812b-35ae-4cf9-b2fd-4f3b3472cfd1_external_file_0.mp4: OK
+2026-12-19 12:54:58,739 [    INFO] [403/590] sub-Cage32M1/sub-Cage32M1_ses-20220623T152344_image/7a7c6554-19e2-4fb5-a28a-8631929ca6b9_external_file_0.mp4: OK
+2026-12-19 12:54:58,811 [    INFO] [404/590] sub-Cage32M1/sub-Cage32M1_ses-20220714T121023_image/6f125d9e-6733-4ec9-ae57-4b9d57be42e8_external_file_0.mp4: OK
+2026-12-19 12:54:58,885 [    INFO] [405/590] sub-Cage288M3/sub-Cage288M3_ses-20250519T150843_image/abe458b6-10fb-40fc-8073-d8ab83d398a0_external_file_0.mp4: OK
+2026-12-19 12:54:58,965 [    INFO] [406/590] sub-Cage288M3/sub-Cage288M3_ses-20250504T165319_image/112e37ba-8499-413b-a70a-4edbb5d495b7_external_file_0.mp4: OK
+2026-12-19 12:54:59,036 [    INFO] [407/590] sub-Cage288M3/sub-Cage288M3_ses-20250514T150938_image/6e87fadb-b037-4674-a4ec-bd49a03a693c_external_file_0.mp4: OK
+2026-12-19 12:54:59,109 [    INFO] [408/590] sub-Cage288M3/sub-Cage288M3_ses-20250509T151529_image/3c14175e-872f-4b52-8acf-0b77af126a45_external_file_0.mp4: OK
+2026-12-19 12:54:59,176 [    INFO] [409/590] sub-Cage288M4/sub-Cage288M4_ses-20250512T144919_image/c7b09df8-5f5d-4a06-9924-c0ecdeab0afd_external_file_0.mp4: OK
+2026-12-19 12:54:59,244 [    INFO] [410/590] sub-Cage288M4/sub-Cage288M4_ses-20250522T160840_image/9fa84d73-337f-43b0-a917-24477b0cd00f_external_file_0.mp4: OK
+2026-12-19 12:54:59,313 [    INFO] [411/590] sub-Cage288M4/sub-Cage288M4_ses-20250517T151141_image/7e0ccd13-23f4-4d28-8454-1d6762dd5f83_external_file_0.mp4: OK
+2026-12-19 12:54:59,385 [    INFO] [412/590] sub-Cage288M4/sub-Cage288M4_ses-20250507T150117_image/8bba87bb-d14e-4ae1-ba7e-3532ee312c79_external_file_0.mp4: OK
+2026-12-19 12:54:59,454 [    INFO] [413/590] sub-Cage16M2/sub-Cage16M2_ses-20220320T114555_image/e7059c60-b4df-4e1c-be09-a6b5b1d0594f_external_file_0.mp4: OK
+2026-12-19 12:54:59,523 [    INFO] [414/590] sub-Cage16M2/sub-Cage16M2_ses-20220317T120000_image/d18bf21e-8c02-414d-b8da-4d09f7b6c303_external_file_0.mp4: OK
+2026-12-19 12:54:59,598 [    INFO] [415/590] sub-Cage16M2/sub-Cage16M2_ses-20220315T144115_image/4703fe6f-5231-434d-aa40-a5ba35af5f9d_external_file_0.mp4: OK
+2026-12-19 12:54:59,673 [    INFO] [416/590] sub-Cage286M1/sub-Cage286M1_ses-20250520T134028_image/8e33c0fb-adf4-4ffb-b6b2-20ec85f088ee_external_file_0.mp4: OK
+2026-12-19 12:54:59,741 [    INFO] [417/590] sub-Cage286M1/sub-Cage286M1_ses-20250510T122026_image/3532be55-e7d0-4f01-8b67-30b13462840d_external_file_0.mp4: OK
+2026-12-19 12:54:59,810 [    INFO] [418/590] sub-Cage286M1/sub-Cage286M1_ses-20250515T123404_image/4269a44e-37af-42a4-9cf9-6db41baf74a6_external_file_0.mp4: OK
+2026-12-19 12:54:59,880 [    INFO] [419/590] sub-Cage286M1/sub-Cage286M1_ses-20250505T134820_image/2b909346-ea11-42ae-9a3d-1951eb7cc78a_external_file_0.mp4: OK
+2026-12-19 12:54:59,951 [    INFO] [420/590] sub-Cage32M3/sub-Cage32M3_ses-20220624T133532_image/d4db21e0-71dc-449f-b979-6f084c3549ae_external_file_0.mp4: OK
+2026-12-19 12:55:00,023 [    INFO] [421/590] sub-Cage32M3/sub-Cage32M3_ses-20220620T132946_image/b9a27c01-9495-41ea-9d5b-256a7417376b_external_file_0.mp4: OK
+2026-12-19 12:55:00,090 [    INFO] [422/590] sub-Cage32M3/sub-Cage32M3_ses-20220713T190217_image/e598bbb1-8b16-455f-8852-2ae094c55502_external_file_0.mp4: OK
+2026-12-19 12:55:00,164 [    INFO] [423/590] sub-Cage186M4/sub-Cage186M4_ses-20241211T125954_image/706e9f03-a281-4d9a-993f-c67dd2ef6556_external_file_0.mp4: OK
+2026-12-19 12:55:00,232 [    INFO] [424/590] sub-Cage186M4/sub-Cage186M4_ses-20241219T125619_image/c7679339-fcd3-458c-9468-7827a24f8935_external_file_0.mp4: OK
+2026-12-19 12:55:00,303 [    INFO] [425/590] sub-Cage186M4/sub-Cage186M4_ses-20241215T125449_image/811cd022-4e27-47fd-969b-fa6c56d6559f_external_file_0.mp4: OK
+2026-12-19 12:55:00,372 [    INFO] [426/590] sub-Cage31M3/sub-Cage31M3_ses-20220622T113121_image/5b42cd92-e1fb-4b64-84cb-825d98483f31_external_file_0.mp4: OK
+2026-12-19 12:55:00,447 [    INFO] [427/590] sub-Cage31M3/sub-Cage31M3_ses-20220626T121119_image/c3ead57e-e9df-4a86-bdfa-de5f217e3d09_external_file_0.mp4: OK
+2026-12-19 12:55:00,519 [    INFO] [428/590] sub-Cage31M3/sub-Cage31M3_ses-20220714T145410_image/71ce4b36-7e5a-4370-940f-89ca9171867f_external_file_0.mp4: OK
+2026-12-19 12:55:00,587 [    INFO] [429/590] sub-Cage287M1/sub-Cage287M1_ses-20250510T133922_image/8dc59f43-b02c-46d4-9425-bc8bf249cc2b_external_file_0.mp4: OK
+2026-12-19 12:55:00,657 [    INFO] [430/590] sub-Cage287M1/sub-Cage287M1_ses-20250515T135805_image/2f255771-c699-46db-8fca-de6d92eef716_external_file_0.mp4: OK
+2026-12-19 12:55:00,737 [    INFO] [431/590] sub-Cage287M1/sub-Cage287M1_ses-20250520T145941_image/1055c37b-740c-41df-9606-7fb93772c569_external_file_0.mp4: OK
+2026-12-19 12:55:00,808 [    INFO] [432/590] sub-Cage287M1/sub-Cage287M1_ses-20250505T150837_image/c3dd22a7-9415-49d4-8a91-519a47a28d2c_external_file_0.mp4: OK
+2026-12-19 12:55:00,879 [    INFO] [433/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220506T170758_image+ophys/93ee0cea-e494-4d8d-a9a7-fe2013a63064_external_file_0.mp4: OK
+2026-12-19 12:55:00,949 [    INFO] [434/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220502T170630_image+ophys/eae58a21-85a7-4995-9a7d-64fba1edb721_external_file_0.mp4: OK
+2026-12-19 12:55:01,020 [    INFO] [435/590] sub-Cage20-M1/sub-Cage20-M1_ses-20220510T153133_image+ophys/9bf6c517-54de-40be-b352-98693e1021ae_external_file_0.mp4: OK
+2026-12-19 12:55:01,089 [    INFO] [436/590] sub-Cage291M1/sub-Cage291M1_ses-20250612T130253_image/e044c6ac-0673-4c4a-9549-87d4dc1956c6_external_file_0.mp4: OK
+2026-12-19 12:55:01,159 [    INFO] [437/590] sub-Cage291M1/sub-Cage291M1_ses-20250617T130443_image/6fa967a2-b54b-4653-a8a8-43c651e6b8aa_external_file_0.mp4: OK
+2026-12-19 12:55:01,227 [    INFO] [438/590] sub-Cage291M1/sub-Cage291M1_ses-20250607T140348_image/68dce0ff-3dc7-4a74-a164-ba0f8b58d3a5_external_file_0.mp4: OK
+2026-12-19 12:55:01,296 [    INFO] [439/590] sub-Cage291M1/sub-Cage291M1_ses-20250620T122501_image/04f49e85-6731-4964-800f-e7ecd9615dd9_external_file_0.mp4: OK
+2026-12-19 12:55:01,367 [    INFO] [440/590] sub-Cage332M4/sub-Cage332M4_ses-20260203T130454_image/0cdbf742-87ed-41c1-b0aa-c42d26d25747_external_file_0.mp4: OK
+2026-12-19 12:55:01,436 [    INFO] [441/590] sub-Cage332M4/sub-Cage332M4_ses-20260124T133012_image/5b11656b-fc85-4a44-8fb2-ff7a8efb3518_external_file_0.mp4: OK
+2026-12-19 12:55:01,505 [    INFO] [442/590] sub-Cage332M4/sub-Cage332M4_ses-20260129T132458_image/f2105976-1487-4486-bb7f-c735388748c8_external_file_0.mp4: OK
+2026-12-19 12:55:01,589 [    INFO] [443/590] sub-Cage332M4/sub-Cage332M4_ses-20260208T132147_image/cf3d0c17-c1d3-4849-9e58-f19c7bd8ab90_external_file_0.mp4: OK
+2026-12-19 12:55:01,667 [    INFO] [444/590] sub-Cage288M2/sub-Cage288M2_ses-20250511T152033_image/5e77906e-6f03-458c-ade8-8dfedcb60e20_external_file_0.mp4: OK
+2026-12-19 12:55:01,743 [    INFO] [445/590] sub-Cage288M2/sub-Cage288M2_ses-20250506T143649_image/a4ae4b26-0afe-4023-8d75-6d415911d0f9_external_file_0.mp4: OK
+2026-12-19 12:55:01,815 [    INFO] [446/590] sub-Cage288M2/sub-Cage288M2_ses-20250516T151138_image/d1b2bbaa-0a88-461d-bced-fd094aadc5c5_external_file_0.mp4: OK
+2026-12-19 12:55:01,890 [    INFO] [447/590] sub-Cage288M2/sub-Cage288M2_ses-20250521T154718_image/968b87be-08aa-43f3-9f5a-7b0cb4d7a635_external_file_0.mp4: OK
+2026-12-19 12:55:01,965 [    INFO] [448/590] sub-Cage288M1/sub-Cage288M1_ses-20250505T162721_image/0b576f7c-9366-4800-9a86-b47d9826bd0c_external_file_0.mp4: OK
+2026-12-19 12:55:02,040 [    INFO] [449/590] sub-Cage288M1/sub-Cage288M1_ses-20250510T145743_image/4d8ae275-6f61-44c9-a2c7-9e0126e4cfbf_external_file_0.mp4: OK
+2026-12-19 12:55:02,117 [    INFO] [450/590] sub-Cage288M1/sub-Cage288M1_ses-20250520T162000_image/7f31eb52-4fe9-4a3a-b4bc-90d3d121c67d_external_file_0.mp4: OK
+2026-12-19 12:55:02,193 [    INFO] [451/590] sub-Cage288M1/sub-Cage288M1_ses-20250515T151825_image/80ba1ceb-eda3-482d-8253-dc8160a23635_external_file_0.mp4: OK
+2026-12-19 12:55:02,266 [    INFO] [452/590] sub-Cage285M1/sub-Cage285M1_ses-20250515T111512_image/db460324-3adb-43dc-bbc2-87d83e487708_external_file_0.mp4: OK
+2026-12-19 12:55:02,341 [    INFO] [453/590] sub-Cage285M1/sub-Cage285M1_ses-20250520T122216_image/cb46c03e-a043-42e7-9c17-a4d6c648e978_external_file_0.mp4: OK
+2026-12-19 12:55:02,411 [    INFO] [454/590] sub-Cage285M1/sub-Cage285M1_ses-20250505T122822_image/ee3c8e1e-153b-4016-974c-cb9b0a3511b5_external_file_0.mp4: OK
+2026-12-19 12:55:02,480 [    INFO] [455/590] sub-Cage285M1/sub-Cage285M1_ses-20250510T105844_image/634cd778-c6d6-4fd3-96dd-1d35dcdad7ee_external_file_0.mp4: OK
+2026-12-19 12:55:02,555 [    INFO] [456/590] sub-Cage287M3/sub-Cage287M3_ses-20250509T135307_image/93e71c48-aab5-48b9-8235-b34271c57dfc_external_file_0.mp4: OK
+2026-12-19 12:55:02,626 [    INFO] [457/590] sub-Cage287M3/sub-Cage287M3_ses-20250504T152713_image/2e670d0b-9dde-460f-8eea-3126099931b8_external_file_0.mp4: OK
+2026-12-19 12:55:02,699 [    INFO] [458/590] sub-Cage287M3/sub-Cage287M3_ses-20250514T134901_image/554c36b0-9c85-494f-8c65-53b951fcba12_external_file_0.mp4: OK
+2026-12-19 12:55:02,767 [    INFO] [459/590] sub-Cage287M3/sub-Cage287M3_ses-20250519T134942_image/6c68daee-19a9-4bea-8b2e-6146c77fb99d_external_file_0.mp4: OK
+2026-12-19 12:55:02,835 [    INFO] [460/590] sub-Cage185M4/sub-Cage185M4_ses-20241211T115500_image/035a3141-7f75-469f-b4ca-49df09ec063b_external_file_0.mp4: OK
+2026-12-19 12:55:02,909 [    INFO] [461/590] sub-Cage185M4/sub-Cage185M4_ses-20241219T115324_image/2e22548f-9cc3-479b-96fa-5f5496891029_external_file_0.mp4: OK
+2026-12-19 12:55:02,982 [    INFO] [462/590] sub-Cage185M4/sub-Cage185M4_ses-20241215T115256_image/22814453-32d6-427b-84f8-ebb3eb6ecd26_external_file_0.mp4: OK
+2026-12-19 12:55:03,055 [    INFO] [463/590] sub-Cage285M4/sub-Cage285M4_ses-20250522T121249_image/09d3b01f-5d46-42be-bbf1-cd606b5d4898_external_file_0.mp4: OK
+2026-12-19 12:55:03,130 [    INFO] [464/590] sub-Cage285M4/sub-Cage285M4_ses-20250517T111626_image/1d4d776c-948d-417b-815e-35f030b1582d_external_file_0.mp4: OK
+2026-12-19 12:55:03,201 [    INFO] [465/590] sub-Cage285M4/sub-Cage285M4_ses-20250507T110231_image/b6c35f82-e870-474f-b447-7feec89c1858_external_file_0.mp4: OK
+2026-12-19 12:55:03,271 [    INFO] [466/590] sub-Cage285M4/sub-Cage285M4_ses-20250512T104245_image/be546d97-4a42-4473-9af3-0405617cfc35_external_file_0.mp4: OK
+2026-12-19 12:55:03,344 [    INFO] [467/590] sub-Cage32M2/sub-Cage32M2_ses-20220625T130356_image/ef446d46-c385-4973-a747-cceeeb69fc23_external_file_0.mp4: OK
+2026-12-19 12:55:03,413 [    INFO] [468/590] sub-Cage32M2/sub-Cage32M2_ses-20220621T155925_image/8d4e613e-03f4-43da-8390-7a197ed166aa_external_file_0.mp4: OK
+2026-12-19 12:55:03,489 [    INFO] [469/590] sub-Cage32M2/sub-Cage32M2_ses-20220714T183010_image/24a57f51-4869-46d1-ae56-1cfaf9795c6e_external_file_0.mp4: OK
+2026-12-19 12:55:03,563 [    INFO] [470/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220504T151050_image+ophys/76faf32e-0a64-4339-a1a8-4b41dd832294_external_file_0.mp4: OK
+2026-12-19 12:55:03,634 [    INFO] [471/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220512T125014_image+ophys/a20d34be-6853-410e-89da-bc0ea107d3dc_external_file_0.mp4: OK
+2026-12-19 12:55:03,704 [    INFO] [472/590] sub-Cage19-M2/sub-Cage19-M2_ses-20220508T140441_image+ophys/61c8471a-56a6-4439-bb7f-e0df9ae8db29_external_file_0.mp4: OK
+2026-12-19 12:55:03,774 [    INFO] [473/590] sub-Cage33M3/sub-Cage33M3_ses-20220625T143758_image/0249baa0-ec8c-47ea-a8fd-a74bcdd7346f_external_file_0.mp4: OK
+2026-12-19 12:55:03,847 [    INFO] [474/590] sub-Cage33M3/sub-Cage33M3_ses-20220621T173531_image/1717029f-c964-4570-9ce4-1be7afd79281_external_file_0.mp4: OK
+2026-12-19 12:55:03,915 [    INFO] [475/590] sub-Cage33M3/sub-Cage33M3_ses-20220715T145007_image/94fad9e3-79f7-45ae-abd1-0fe103295e22_external_file_0.mp4: OK
+2026-12-19 12:55:03,985 [    INFO] [476/590] sub-Cage16M3/sub-Cage16M3_ses-20220317T120000_image/de6201ee-ff1c-4c36-9cea-91bd1239ec54_external_file_0.mp4: OK
+2026-12-19 12:55:04,065 [    INFO] [477/590] sub-Cage16M3/sub-Cage16M3_ses-20220314T172531_image/16c26241-19cf-48b5-b05a-ef01f38b3722_external_file_0.mp4: OK
+2026-12-19 12:55:04,143 [    INFO] [478/590] sub-Cage16M3/sub-Cage16M3_ses-20220312T161036_image/bcb7b1b1-30c1-4801-a763-925d2e144a70_external_file_0.mp4: OK
+2026-12-19 12:55:04,224 [    INFO] [479/590] sub-Cage286M2/sub-Cage286M2_ses-20250516T123342_image/02670cb0-b656-48e3-81da-fa66135ff3bc_external_file_0.mp4: OK
+2026-12-19 12:55:04,309 [    INFO] [480/590] sub-Cage286M2/sub-Cage286M2_ses-20250521T130840_image/a3f30d9b-3957-4fe2-973f-16003e31ef25_external_file_0.mp4: OK
+2026-12-19 12:55:04,380 [    INFO] [481/590] sub-Cage286M2/sub-Cage286M2_ses-20250506T120133_image/41d1b918-ab16-4cf0-9a36-741f99335db4_external_file_0.mp4: OK
+2026-12-19 12:55:04,449 [    INFO] [482/590] sub-Cage286M2/sub-Cage286M2_ses-20250511T123852_image/ce928545-e15a-4990-9977-3f6768ccca84_external_file_0.mp4: OK
+2026-12-19 12:55:04,519 [    INFO] [483/590] sub-Cage16M1/sub-Cage16M1_ses-20220311T120000_image/a8b5dfb8-b382-4fa3-b34c-a8a6649fbb83_external_file_0.mp4: OK
+2026-12-19 12:55:04,589 [    INFO] [484/590] sub-Cage16M1/sub-Cage16M1_ses-20220316T160658_image/0a8470ab-f9b1-4d1d-811b-d7be95026523_external_file_0.mp4: OK
+2026-12-19 12:55:04,657 [    INFO] [485/590] sub-Cage16M1/sub-Cage16M1_ses-20220318T161846_image/7d76d00c-c699-4c32-bea1-c5e993ee3124_external_file_0.mp4: OK
+2026-12-19 12:55:04,726 [    INFO] [486/590] sub-Cage286M4/sub-Cage286M4_ses-20250507T122108_image/038e41ba-dee9-46a5-a826-d2639a6dfddc_external_file_0.mp4: OK
+2026-12-19 12:55:04,794 [    INFO] [487/590] sub-Cage286M4/sub-Cage286M4_ses-20250522T133202_image/83c8e866-47e0-472f-9ee7-689dfc39ebd5_external_file_0.mp4: OK
+2026-12-19 12:55:04,865 [    INFO] [488/590] sub-Cage286M4/sub-Cage286M4_ses-20250512T120634_image/fbe155ba-91c4-443d-b9da-d957bd41e506_external_file_0.mp4: OK
+2026-12-19 12:55:04,933 [    INFO] [489/590] sub-Cage286M4/sub-Cage286M4_ses-20250517T123605_image/8764b810-315f-4b26-8669-928c282b95de_external_file_0.mp4: OK
+2026-12-19 12:55:05,004 [    INFO] [490/590] sub-Cage187M3/sub-Cage187M3_ses-20241210T135356_image/13f701d7-79f7-4a7e-8183-283d7407d4bb_external_file_0.mp4: OK
+2026-12-19 12:55:05,074 [    INFO] [491/590] sub-Cage187M3/sub-Cage187M3_ses-20241218T135318_image/54e23b42-a84f-4503-9fc1-b76207eb34ab_external_file_0.mp4: OK
+2026-12-19 12:55:05,142 [    INFO] [492/590] sub-Cage187M3/sub-Cage187M3_ses-20241214T142214_image/bd801dd1-72d4-4495-84ad-623038a1a963_external_file_0.mp4: OK
+2026-12-19 12:55:05,211 [    INFO] [493/590] sub-Cage290M3/sub-Cage290M3_ses-20250621T122042_image/8af843cf-740b-497b-8652-56058552ea81_external_file_0.mp4: OK
+2026-12-19 12:55:05,281 [    INFO] [494/590] sub-Cage290M3/sub-Cage290M3_ses-20250620T110214_image/d054e83c-28d4-4d47-966d-d0ec63e96feb_external_file_0.mp4: OK
+2026-12-19 12:55:05,352 [    INFO] [495/590] sub-Cage290M3/sub-Cage290M3_ses-20250615T113120_image/fa547088-acf4-4e62-a4a9-dc4173bf1add_external_file_0.mp4: OK
+2026-12-19 12:55:05,428 [    INFO] [496/590] sub-Cage290M3/sub-Cage290M3_ses-20250611T114558_image/dc6f4632-da54-4b18-9e8b-05817d2acf0d_external_file_0.mp4: OK
+2026-12-19 12:55:05,518 [    INFO] [497/590] sub-Cage285M3/sub-Cage285M3_ses-20250514T110454_image/e67f78b6-671b-43ff-aa43-fc62df0a1b8c_external_file_0.mp4: OK
+2026-12-19 12:55:05,588 [    INFO] [498/590] sub-Cage285M3/sub-Cage285M3_ses-20250519T111009_image/43daf170-b5ee-4abd-8fae-c60326fdff9c_external_file_0.mp4: OK
+2026-12-19 12:55:05,657 [    INFO] [499/590] sub-Cage285M3/sub-Cage285M3_ses-20250504T124113_image/4fd1d4ca-0427-49f3-a984-e7c07e24a9a6_external_file_0.mp4: OK
+2026-12-19 12:55:05,728 [    INFO] [500/590] sub-Cage285M3/sub-Cage285M3_ses-20250509T111212_image/546699a4-ff05-47a1-9960-4bc0b8bf3dfc_external_file_0.mp4: OK
+2026-12-19 12:55:05,801 [    INFO] [501/590] sub-Cage33M4/sub-Cage33M4_ses-20220715T162505_image/38169d10-f4b5-45dc-b218-6cd2c22970b9_external_file_0.mp4: OK
+2026-12-19 12:55:05,874 [    INFO] [502/590] sub-Cage33M4/sub-Cage33M4_ses-20220622T144041_image/1d9e18ba-2991-4a58-b233-dcc0191ea832_external_file_0.mp4: OK
+2026-12-19 12:55:05,942 [    INFO] [503/590] sub-Cage33M4/sub-Cage33M4_ses-20220626T151614_image/7f0f72ad-583f-45fb-9ddf-7d8f29b43604_external_file_0.mp4: OK
+2026-12-19 12:55:06,015 [    INFO] [504/590] sub-Cage290M1/sub-Cage290M1_ses-20250621T110045_image/53fb306a-548b-4f50-b402-c3bc2e448a34_external_file_0.mp4: OK
+2026-12-19 12:55:06,084 [    INFO] [505/590] sub-Cage290M1/sub-Cage290M1_ses-20250617T113935_image/c4a77122-d89b-4ff6-80de-a2237ca4b295_external_file_0.mp4: OK
+2026-12-19 12:55:06,152 [    INFO] [506/590] sub-Cage290M1/sub-Cage290M1_ses-20250612T114252_image/43771e2d-1af9-4f9e-a3ae-9e0fe66ad68f_external_file_0.mp4: OK
+2026-12-19 12:55:06,225 [    INFO] [507/590] sub-Cage290M1/sub-Cage290M1_ses-20250607T124322_image/a2f7f0b4-8189-4554-8bf2-6a8ebc303a80_external_file_0.mp4: OK
+2026-12-19 12:55:06,293 [    INFO] [508/590] sub-Cage287M2/sub-Cage287M2_ses-20250511T140049_image/c03e01ea-9d54-4df9-ae73-c1b0235188d7_external_file_0.mp4: OK
+2026-12-19 12:55:06,361 [    INFO] [509/590] sub-Cage287M2/sub-Cage287M2_ses-20250506T131833_image/f819904f-ab83-480c-9bd9-b30a00c44b94_external_file_0.mp4: OK
+2026-12-19 12:55:06,429 [    INFO] [510/590] sub-Cage287M2/sub-Cage287M2_ses-20250516T135157_image/84badf36-6c0a-4922-af10-e2bb255ab73b_external_file_0.mp4: OK
+2026-12-19 12:55:06,498 [    INFO] [511/590] sub-Cage287M2/sub-Cage287M2_ses-20250521T142842_image/36aa11a4-f298-4bcf-b6f3-af5219552ffc_external_file_0.mp4: OK
+2026-12-19 12:55:06,570 [    INFO] [512/590] sub-Cage188M2/sub-Cage188M2_ses-20241218T145640_image/81172ce4-deb9-4247-b21c-766fbe31694b_external_file_0.mp4: OK
+2026-12-19 12:55:06,642 [    INFO] [513/590] sub-Cage188M2/sub-Cage188M2_ses-20241210T145836_image/1dd8a307-6e13-479a-9b5c-3012d5f4138e_external_file_0.mp4: OK
+2026-12-19 12:55:06,711 [    INFO] [514/590] sub-Cage188M2/sub-Cage188M2_ses-20241214T153112_image/99365b56-015f-4e06-8dba-b4420115490c_external_file_0.mp4: OK
+2026-12-19 12:55:06,780 [    INFO] [515/590] sub-Cage185M2/sub-Cage185M2_ses-20241209T115735_image/66f5bd5c-a408-4d30-bea7-cfddac00ee43_external_file_0.mp4: OK
+2026-12-19 12:55:06,853 [    INFO] [516/590] sub-Cage185M2/sub-Cage185M2_ses-20241217T121317_image/1cefcab2-23b2-43a0-be34-6d075e43e90b_external_file_0.mp4: OK
+2026-12-19 12:55:06,920 [    INFO] [517/590] sub-Cage185M2/sub-Cage185M2_ses-20241213T120852_image/f3e818c9-3931-4b88-bd8c-556b1286689c_external_file_0.mp4: OK
+2026-12-19 12:55:06,991 [    INFO] [518/590] sub-Cage291M4/sub-Cage291M4_ses-20250623T133803_image/3b5fe318-e249-449c-b459-259073e31c3a_external_file_0.mp4: OK
+2026-12-19 12:55:07,065 [    INFO] [519/590] sub-Cage291M4/sub-Cage291M4_ses-20250619T125414_image/dbd60923-a936-4d1b-a4e5-a0d1c56a7437_external_file_0.mp4: OK
+2026-12-19 12:55:07,137 [    INFO] [520/590] sub-Cage291M4/sub-Cage291M4_ses-20250614T123813_image/5e326ec4-15c1-46ae-bbd8-ffec194d6298_external_file_0.mp4: OK
+2026-12-19 12:55:07,212 [    INFO] [521/590] sub-Cage291M4/sub-Cage291M4_ses-20250609T135916_image/aae8d346-5cd9-46fe-8d09-fdf4ac7a805d_external_file_0.mp4: OK
+2026-12-19 12:55:07,284 [    INFO] [522/590] sub-Cage15M3/sub-Cage15M3_ses-20220314T155533_image/15853c6c-bc41-4db6-b51b-ef0026e39c3d_external_file_0.mp4: OK
+2026-12-19 12:55:07,354 [    INFO] [523/590] sub-Cage15M3/sub-Cage15M3_ses-20220311T120000_image/e61f3b39-bdda-465c-9e37-e7d6be362ac6_external_file_0.mp4: OK
+2026-12-19 12:55:07,427 [    INFO] [524/590] sub-Cage15M3/sub-Cage15M3_ses-20220317T132116_image/06e66ab4-8fca-4908-8297-0b3bf46cc920_external_file_0.mp4: OK
+2026-12-19 12:55:07,498 [    INFO] [525/590] sub-Cage186M1/sub-Cage186M1_ses-20241212T124946_image/c4864b6a-b55c-448c-83fd-affad17b0b2f_external_file_0.mp4: OK
+2026-12-19 12:55:07,569 [    INFO] [526/590] sub-Cage186M1/sub-Cage186M1_ses-20241208T132027_image/496a7318-b7f0-41c9-825b-12e76acdfeaf_external_file_0.mp4: OK
+2026-12-19 12:55:07,638 [    INFO] [527/590] sub-Cage186M1/sub-Cage186M1_ses-20241216T131857_image/7d19766f-275c-4fc9-a008-944b341174c1_external_file_0.mp4: OK
+2026-12-19 12:55:07,708 [    INFO] [528/590] sub-Cage333M3/sub-Cage333M3_ses-20260206T152439_image/04c82dd3-313d-4143-8698-fcce3f9aefd0_external_file_0.mp4: OK
+2026-12-19 12:55:07,780 [    INFO] [529/590] sub-Cage333M3/sub-Cage333M3_ses-20260127T152157_image/c2aa67b9-952c-4409-b6fd-f9daefc96599_external_file_0.mp4: OK
+2026-12-19 12:55:07,851 [    INFO] [530/590] sub-Cage333M3/sub-Cage333M3_ses-20260201T150203_image/2a606103-a06f-46e1-9bcd-ce62d3a270a7_external_file_0.mp4: OK
+2026-12-19 12:55:07,925 [    INFO] [531/590] sub-Cage333M3/sub-Cage333M3_ses-20260122T164158_image/4f1af078-b65e-4540-bab6-b24f86461675_external_file_0.mp4: OK
+2026-12-19 12:55:07,995 [    INFO] [532/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220511T143543_image+ophys/8f0f78d9-8efc-4dbf-9850-79f74319d065_external_file_0.mp4: OK
+2026-12-19 12:55:08,067 [    INFO] [533/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220503T172727_image+ophys/dfb4cefc-7413-42ea-9a0c-14771ae2289e_external_file_0.mp4: OK
+2026-12-19 12:55:08,139 [    INFO] [534/590] sub-Cage20-M3/sub-Cage20-M3_ses-20220507T144557_image+ophys/267637a8-ab47-466f-92d1-f3735b4334e2_external_file_0.mp4: OK
+2026-12-19 12:55:08,218 [    INFO] [535/590] sub-Cage16M4/sub-Cage16M4_ses-20220316T173744_image/fe2aaac4-cc1d-4719-849b-70aa2c9af5a9_external_file_0.mp4: OK
+2026-12-19 12:55:08,295 [    INFO] [536/590] sub-Cage16M4/sub-Cage16M4_ses-20220313T155706_image/871457e2-2e49-41ce-be87-047080385b3c_external_file_0.mp4: OK
+2026-12-19 12:55:08,376 [    INFO] [537/590] sub-Cage16M4/sub-Cage16M4_ses-20220319T125120_image/06a04409-0cfd-4ed7-827b-50dd71cecd13_external_file_0.mp4: OK
+2026-12-19 12:55:08,448 [    INFO] [538/590] sub-Cage31M1/sub-Cage31M1_ses-20220715T120024_image/4502c00f-7071-4891-9f43-7a4d9c217a5f_external_file_0.mp4: OK
+2026-12-19 12:55:08,518 [    INFO] [539/590] sub-Cage31M1/sub-Cage31M1_ses-20220713T134806_image/7695a381-91b1-4eb8-87c2-1213c2f4467a_external_file_0.mp4: OK
+2026-12-19 12:55:08,587 [    INFO] [540/590] sub-Cage31M1/sub-Cage31M1_ses-20220621T141852_image/bd57d11a-a661-405f-9285-f59d6ee7c62c_external_file_0.mp4: OK
+2026-12-19 12:55:08,656 [    INFO] [541/590] sub-Cage15M1/sub-Cage15M1_ses-20220315T131415_image/1a233f2d-9708-4b84-a898-d95f6524904b_external_file_0.mp4: OK
+2026-12-19 12:55:08,722 [    INFO] [542/590] sub-Cage15M1/sub-Cage15M1_ses-20220312T144012_image/0581e038-6942-4015-9525-9e10f07d55f7_external_file_0.mp4: OK
+2026-12-19 12:55:08,793 [    INFO] [543/590] sub-Cage15M1/sub-Cage15M1_ses-20220318T144933_image/7016dab4-34d1-438a-92f0-95ac0eeac392_external_file_0.mp4: OK
+2026-12-19 12:55:08,862 [    INFO] [544/590] sub-Cage330M2/sub-Cage330M2_ses-20260204T113304_image/6393c4d1-7fca-4354-9f0b-ab1d02b11ec2_external_file_0.mp4: OK
+2026-12-19 12:55:08,933 [    INFO] [545/590] sub-Cage330M2/sub-Cage330M2_ses-20260130T103311_image/ac1b4c4e-4296-4769-9b16-a7c9396a56d2_external_file_0.mp4: OK
+2026-12-19 12:55:09,006 [    INFO] [546/590] sub-Cage330M2/sub-Cage330M2_ses-20260125T104332_image/6148677a-5928-4f9e-98fe-a2dd3a8bc5d1_external_file_0.mp4: OK
+2026-12-19 12:55:09,073 [    INFO] [547/590] sub-Cage330M2/sub-Cage330M2_ses-20260209T121156_image/2505b87d-953e-4bf8-abc6-c44ed7653238_external_file_0.mp4: OK
+2026-12-19 12:55:09,143 [    INFO] [548/590] sub-Cage33M1/sub-Cage33M1_ses-20220627T153717_image/9b6ffda6-9f45-4d00-9528-0a02fc9a2254_external_file_0.mp4: OK
+2026-12-19 12:55:09,217 [    INFO] [549/590] sub-Cage33M1/sub-Cage33M1_ses-20220619T153003_image/9857e39e-24a3-4d7f-ae34-e28336e31bae_external_file_0.mp4: OK
+2026-12-19 12:55:09,288 [    INFO] [550/590] sub-Cage33M1/sub-Cage33M1_ses-20220623T165706_image/c8b90735-cb3e-4c2a-820b-80ff28569d2a_external_file_0.mp4: OK
+2026-12-19 12:55:09,359 [    INFO] [551/590] sub-Cage20-M2/sub-Cage20-M2_ses-20220509T152316_image+ophys/0dc95966-054c-493d-b171-2c1b2f98aec5_external_file_0.mp4: OK
+2026-12-19 12:55:09,427 [    INFO] [552/590] sub-Cage20-M2/sub-Cage20-M2_ses-20220513T152341_image+ophys/ce1dd9ca-6b72-406d-ac8a-b74bd6653d5f_external_file_0.mp4: OK
+2026-12-19 12:55:09,496 [    INFO] [553/590] sub-Cage31M4/sub-Cage31M4_ses-20220714T163417_image/2daea352-ca0a-406c-a308-d6b8d4054563_external_file_0.mp4: OK
+2026-12-19 12:55:09,569 [    INFO] [554/590] sub-Cage31M4/sub-Cage31M4_ses-20220620T115017_image/7626bd7f-3cc2-4ba1-a4d5-a9608da1e5db_external_file_0.mp4: OK
+2026-12-19 12:55:09,637 [    INFO] [555/590] sub-Cage31M4/sub-Cage31M4_ses-20220624T120011_image/2f63a504-a5b2-4282-9d67-54a9c9e3773e_external_file_0.mp4: OK
+2026-12-19 12:55:09,707 [    INFO] [556/590] sub-Cage6M2/sub-Cage6M2_ses-20220205T131817_image/a5b6a79b-04e4-4340-9841-12a3a2c24a73_external_file_0.mp4: OK
+2026-12-19 12:55:09,776 [    INFO] [557/590] sub-Cage6M2/sub-Cage6M2_ses-20220213T124412_image/3eacb592-9cde-4cfa-91b7-640ad77997bf_external_file_0.mp4: OK
+2026-12-19 12:55:09,846 [    INFO] [558/590] sub-Cage6M2/sub-Cage6M2_ses-20220209T122243_image/13fe24b6-b1d8-4972-b576-266c0adf413e_external_file_0.mp4: OK
+2026-12-19 12:55:09,916 [    INFO] [559/590] sub-Cage285M2/sub-Cage285M2_ses-20250511T111853_image/b07d8419-0016-43d5-a84b-45245e8882d8_external_file_0.mp4: OK
+2026-12-19 12:55:09,984 [    INFO] [560/590] sub-Cage285M2/sub-Cage285M2_ses-20250516T111421_image/b76c5546-d52f-4aba-b234-bd10611f973f_external_file_0.mp4: OK
+2026-12-19 12:55:10,056 [    INFO] [561/590] sub-Cage285M2/sub-Cage285M2_ses-20250521T114927_image/300d006f-6944-4b15-ba57-d0c96fb200f3_external_file_0.mp4: OK
+2026-12-19 12:55:10,128 [    INFO] [562/590] sub-Cage285M2/sub-Cage285M2_ses-20250506T104031_image/73592ae5-a7b5-41c0-86ed-812b202d1d9c_external_file_0.mp4: OK
+2026-12-19 12:55:10,197 [    INFO] [563/590] sub-Cage33M2/sub-Cage33M2_ses-20220714T200453_image/5d590033-a4dd-4389-9522-4aba833c5084_external_file_0.mp4: OK
+2026-12-19 12:55:10,271 [    INFO] [564/590] sub-Cage33M2/sub-Cage33M2_ses-20220624T150737_image/b0f785c2-332c-498e-8b9d-1aaafa995677_external_file_0.mp4: OK
+2026-12-19 12:55:10,345 [    INFO] [565/590] sub-Cage33M2/sub-Cage33M2_ses-20220620T150753_image/08d9d1b1-54e2-44bd-9541-772e650daf89_external_file_0.mp4: OK
+2026-12-19 12:55:10,426 [    INFO] [566/590] sub-Cage286M3/sub-Cage286M3_ses-20250519T122934_image/c8b744d3-b8ca-4175-ab44-bee86e87e41c_external_file_0.mp4: OK
+2026-12-19 12:55:10,499 [    INFO] [567/590] sub-Cage286M3/sub-Cage286M3_ses-20250504T140546_image/067f467c-4189-4e98-a1e0-8fd45f312ca7_external_file_0.mp4: OK
+2026-12-19 12:55:10,568 [    INFO] [568/590] sub-Cage286M3/sub-Cage286M3_ses-20250509T123251_image/84061ec2-664a-48fa-b54b-bd3cf54635bc_external_file_0.mp4: OK
+2026-12-19 12:55:10,638 [    INFO] [569/590] sub-Cage286M3/sub-Cage286M3_ses-20250514T122919_image/5f534bc8-be61-4d45-b912-850f0ac0c253_external_file_0.mp4: OK
+2026-12-19 12:55:10,710 [    INFO] [570/590] sub-Cage332M1/sub-Cage332M1_ses-20260123T150242_image/3643a614-76e6-46c2-a2f8-3fd8eba024ba_external_file_0.mp4: OK
+2026-12-19 12:55:10,778 [    INFO] [571/590] sub-Cage332M1/sub-Cage332M1_ses-20260128T121145_image/c3475b83-bde1-45a0-a20a-33bc92f272f2_external_file_0.mp4: OK
+2026-12-19 12:55:10,850 [    INFO] [572/590] sub-Cage332M1/sub-Cage332M1_ses-20260207T133146_image/da4c898c-a470-48b3-bfe1-f7eaac94259b_external_file_0.mp4: OK
+2026-12-19 12:55:10,916 [    INFO] [573/590] sub-Cage332M1/sub-Cage332M1_ses-20260202T134937_image/d1584bbb-e9e8-44a4-9d93-2e2cbb48b8c1_external_file_0.mp4: OK
+2026-12-19 12:55:10,984 [    INFO] [574/590] sub-Cage31M2/sub-Cage31M2_ses-20220623T134513_image/b0894d79-b724-48b0-a53c-0646b33b5a1c_external_file_0.mp4: OK
+2026-12-19 12:55:11,054 [    INFO] [575/590] sub-Cage31M2/sub-Cage31M2_ses-20220619T122142_image/af4bbbd5-69d7-4d62-9b18-3e70fcbe7eed_external_file_0.mp4: OK
+2026-12-19 12:55:11,123 [    INFO] [576/590] sub-Cage31M2/sub-Cage31M2_ses-20220627T115832_image/6d2b0453-431a-41b9-a80d-7e730680523e_external_file_0.mp4: OK
+2026-12-19 12:55:11,192 [    INFO] [577/590] sub-Cage6M1/sub-Cage6M1_ses-20220202T123803_image/2247030a-cd58-4450-a443-675211511453_external_file_0.mp4: OK
+2026-12-19 12:55:11,261 [    INFO] [578/590] sub-Cage6M1/sub-Cage6M1_ses-20220210T123626_image/701026a6-6fcc-4f4a-9eb7-a4b8ce95bf1e_external_file_0.mp4: OK
+2026-12-19 12:55:11,334 [    INFO] [579/590] sub-Cage6M1/sub-Cage6M1_ses-20220206T121103_image/43432bd3-7eab-4935-8443-35bad17a19ba_external_file_0.mp4: OK
+2026-12-19 12:55:11,404 [    INFO] [580/590] sub-Cage291M2/sub-Cage291M2_ses-20250618T125422_image/9b0748bc-c5f5-4209-9aa8-239d2051c60b_external_file_0.mp4: OK
+2026-12-19 12:55:11,476 [    INFO] [581/590] sub-Cage291M2/sub-Cage291M2_ses-20250613T122120_image/1aab4e87-fe62-4ff0-9a86-39ab253f6869_external_file_0.mp4: OK
+2026-12-19 12:55:11,544 [    INFO] [582/590] sub-Cage291M2/sub-Cage291M2_ses-20250608T134642_image/25bbadc1-12cb-4df9-a58c-2ac680566db3_external_file_0.mp4: OK
+2026-12-19 12:55:11,615 [    INFO] [583/590] sub-Cage291M2/sub-Cage291M2_ses-20250622T121836_image/efd60d96-b9b1-4db9-a00e-f526c29d8970_external_file_0.mp4: OK
+2026-12-19 12:55:11,688 [    INFO] [584/590] sub-Cage330M1/sub-Cage330M1_ses-20260128T103112_image/a82ce5cf-0639-4daf-bf4e-931706742b91_external_file_0.mp4: OK
+2026-12-19 12:55:11,760 [    INFO] [585/590] sub-Cage330M1/sub-Cage330M1_ses-20260202T121537_image/a65b0a6b-f285-4084-b47e-e1a9ca037928_external_file_0.mp4: OK
+2026-12-19 12:55:11,833 [    INFO] [586/590] sub-Cage330M1/sub-Cage330M1_ses-20260207T120317_image/a23041b7-aa58-4825-9294-584526a85bf6_external_file_0.mp4: OK
+2026-12-19 12:55:11,907 [    INFO] [587/590] sub-Cage330M1/sub-Cage330M1_ses-20260123T114837_image/2a4f2219-d3f8-4d8b-b625-fd1352a30340_external_file_0.mp4: OK
+2026-12-19 12:55:11,977 [    INFO] [588/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220505T150442_image+ophys/24fea023-73ea-49a0-9b87-3bd862f57346_external_file_0.mp4: OK
+2026-12-19 12:55:12,049 [    INFO] [589/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220509T133739_image+ophys/04c4c736-2aee-4486-9b7f-4660431174aa_external_file_0.mp4: OK
+2026-12-19 12:55:12,120 [    INFO] [590/590] sub-Cage19-M1/sub-Cage19-M1_ses-20220513T133522_image+ophys/ff31e526-9ace-4c34-9848-537d83187c2b_external_file_0.mp4: OK
+2026-12-19 12:55:13,709 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 817
+By severity:
+  ERROR: 227
+  INFO: 590
+By validator:
+  dandi: 590
+  nwbinspector: 227
+By standard:
+  DANDI-LAYOUT: 590
+  N/A: 227
+2026-12-19 12:55:13,709 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.49.58Z-4543.log
+2026-12-19 12:55:14,597 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.55.14Z-93268.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
